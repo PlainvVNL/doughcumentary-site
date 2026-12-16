@@ -5,7 +5,7 @@ Usage:
   python3 build.py                 -> dist/  (production, clean URLs, only posts dated <= today KST)
   python3 build.py --preview       -> preview/ (links end with index.html, all posts shown)
 """
-import argparse, datetime, html, os, re, shutil, sys
+import argparse, datetime, hashlib, html, os, re, shutil, sys
 
 SITE = "https://doughcumentary.com"
 FB = "https://www.facebook.com/doughcumentary"
@@ -13,6 +13,7 @@ NAME = "Doughcumentary"
 TAGLINE = "Flour, water, salt, yeast. And time."
 DESC = "วิทยาศาสตร์ของโดพิซซ่านาโปลี อธิบายให้เข้าใจง่าย เรียนรู้ไปพร้อมกันทีละเรื่อง"
 ROOT = os.path.dirname(os.path.abspath(__file__))
+CSS_VER = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
 TH_MONTHS = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน",
              "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"]
 
@@ -257,7 +258,7 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{root}assets/fonts/ibm-plex-sans-thai-thai-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v={CSS_VER}">
 {jsonld}
 </head>
 <body>
