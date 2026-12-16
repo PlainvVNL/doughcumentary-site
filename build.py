@@ -92,6 +92,19 @@ def parse_post(path):
             h2 = sec[0].strip().strip("“”")
             sec = sec[1:]
         out.append((h2, sec))
+    # defaults so that automated posts need only: date, image, level, topic
+    meta.setdefault("slug", meta.get("date", ""))
+    m = re.search(r"/photos/(\d+)/", meta.get("image", ""))
+    if m:
+        meta.setdefault("image_id", m.group(1))
+    meta["level"] = meta.get("level", "").strip(" :")
+    if not re.fullmatch(r"L\d", meta["level"]):
+        meta["level"] = ""
+    meta["topic"] = meta.get("topic", "").strip(" :")
+    if not meta.get("description"):
+        intro = [l.strip() for l in (out[0][1] if out else []) if l.strip()]
+        text = " ".join(intro[:3])
+        meta["description"] = text[:140].rstrip() + ("…" if len(text) > 140 else "")
     return dict(meta=meta, title=title, sections=out, sources=sources, credit=credit, tags=tags)
 
 
