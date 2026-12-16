@@ -1,0 +1,6 @@
+date: 2027-01-01
+image: https://images.pexels.com/photos/11292843/pexels-photo-11292843.jpeg
+level: L1
+topic: ทดสอบ
+---
+ทดสอบระบบอัตโนมัติ "quote" ไทย
