@@ -10,7 +10,7 @@ import argparse, datetime, html, os, re, shutil, sys
 SITE = "https://doughcumentary.com"
 FB = "https://www.facebook.com/doughcumentary"
 NAME = "Doughcumentary"
-TAGLINE = "จากคนนวดโดที่บ้าน สู่พิซซ่านาโปลีสไตล์ญี่ปุ่น"
+TAGLINE = "Flour, water, salt, yeast. And time."
 DESC = "วิทยาศาสตร์ของโดพิซซ่านาโปลี อธิบายให้เข้าใจง่าย เรียนรู้ไปพร้อมกันทีละเรื่อง"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TH_MONTHS = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน",
@@ -30,9 +30,13 @@ CURRICULUM = [
 CURRENT_LEVEL = "L1"
 
 
+EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+             "August", "September", "October", "November", "December"]
+
+
 def thai_date(iso):
     y, m, d = map(int, iso.split("-"))
-    return f"{d} {TH_MONTHS[m-1]} {y+543}"
+    return f"{d} {EN_MONTHS[m-1]} {y}"
 
 
 def esc(s):
@@ -150,6 +154,56 @@ def slugify_id(s, n):
     return f"s{n}"
 
 
+# Glossary: first mention of each term in an article gets a definition on hover/tap.
+# (pattern, definition) — longer/more specific patterns first. Keep definitions verified.
+GLOSSARY = [
+    (r"\bhydration\b", "สัดส่วนน้ำเทียบกับน้ำหนักแป้ง เช่น แป้ง 1,000 กรัม น้ำ 700 กรัม คือ 70%"),
+    (r"ค่า W", "ตัวเลขบอกความแข็งแรงของแป้ง ได้จากการทดสอบด้วยเครื่อง alveograph ยิ่งสูง โดยิ่งทนการหมักนาน"),
+    (r"กลูเตนิน", "โปรตีนในแป้งสาลีที่ให้ความเหนียวและความยืดหยุ่นกับโด"),
+    (r"กลิอาดิน", "โปรตีนในแป้งสาลีที่ให้ความยืดและความหนืดกับโด"),
+    (r"กลูเต็น", "เครือข่ายโปรตีนที่ทำให้โดยืดและกักแก๊สได้ เกิดเมื่อกลิอาดินกับกลูเตนินเจอน้ำและแรงนวด"),
+    (r"\bpreferment\b|พรีเฟอร์เมนต์", "ส่วนผสมแป้ง น้ำ และยีสต์ที่หมักไว้ล่วงหน้า ก่อนนำไปผสมโดหลัก เช่น biga และ poolish"),
+    (r"\bbiga\b", "preferment แบบน้ำน้อย ลักษณะร่วนและค่อนข้างแข็ง"),
+    (r"\bpoolish\b", "preferment แบบเหลว ใช้น้ำกับแป้งน้ำหนักเท่ากัน"),
+    (r"เบอร์ 00|Tipo 00", "เกรดแป้งอิตาลีที่สีละเอียดที่สุด เลข 00 บอกระดับการสี (ปริมาณเถ้า) ไม่ได้บอกปริมาณโปรตีน"),
+    (r"\bAVPN\b", "Associazione Verace Pizza Napoletana สมาคมที่กำหนดมาตรฐานพิซซ่านาโปลีแบบดั้งเดิม"),
+    (r"\bplasmolysis\b", "การที่เซลล์หดตัวเพราะเสียน้ำออกไปสู่สารละลายที่เข้มข้นกว่า เช่น น้ำเกลือ"),
+    (r"baker&#x27;s percentage|baker's percentage", "วิธีเขียนสูตรที่คิดทุกส่วนผสมเป็นเปอร์เซ็นต์ของน้ำหนักแป้ง โดยให้แป้งเป็น 100%"),
+    (r"\bcornicione\b", "ขอบพิซซ่าที่พองขึ้นระหว่างอบ"),
+]
+
+
+def add_glossary(body_html):
+    """Wrap the first mention of each glossary term in paragraphs/lists (not headings or the CTA)."""
+    tokens = re.split(r"(<h2[^>]*>.*?</h2>|<aside.*?</aside>|<[^>]+>)", body_html, flags=re.S)
+    used, n = set(), 0
+    for i, tok in enumerate(tokens):
+        if not tok or tok.startswith("<"):
+            continue
+        hits = []  # (start, end, definition) on the original text only
+        for gi, (pat, definition) in enumerate(GLOSSARY):
+            if gi in used:
+                continue
+            for m in re.finditer(pat, tok):
+                if any(m.start() < e and s0 < m.end() for s0, e, _ in hits):
+                    continue
+                hits.append((m.start(), m.end(), definition))
+                used.add(gi)
+                break
+        if not hits:
+            continue
+        out, pos = [], 0
+        for s0, e, definition in sorted(hits):
+            n += 1
+            out.append(tok[pos:s0])
+            out.append(f'<span class="term" tabindex="0" aria-describedby="g{n}">{tok[s0:e]}'
+                       f'<span class="tip" role="tooltip" id="g{n}">{esc(definition)}</span></span>')
+            pos = e
+        out.append(tok[pos:])
+        tokens[i] = "".join(out)
+    return "".join(tokens)
+
+
 def render_article_body(post):
     html_parts, toc = [], []
     n = 0
@@ -169,7 +223,7 @@ def render_article_body(post):
             html_parts.append(f'<aside class="cta"><p>{cta_text}</p><a class="btn" href="{FB}" rel="noopener">เล่าให้ฟังที่เพจ Facebook</a></aside>')
         else:
             html_parts.extend(parts)
-    return "\n".join(html_parts), toc
+    return add_glossary("\n".join(html_parts)), toc
 
 
 def intro_text(post):
@@ -207,21 +261,20 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 {jsonld}
 </head>
 <body>
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="{root}{'index.html' if ext else ''}">Dough<span>cumentary</span></a>
-    <nav>{nav_html}<a class="fb" href="{FB}" rel="noopener">Facebook</a></nav>
+    <nav aria-label="เมนูหลัก">{nav_html}<a href="{FB}" rel="noopener">Facebook</a></nav>
   </div>
 </header>
-<main>
+<main id="main">
 {body}
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="brand small">Dough<span>cumentary</span></p>
-    <p>{TAGLINE}</p>
-    <p><a href="{FB}" rel="noopener">เพจ Facebook</a> · <a href="{root}articles/{ext}">บทความทั้งหมด</a> · <a href="{root}about/{ext}">เกี่ยวกับเพจ</a></p>
-    <p class="muted">© {datetime.date.today().year} Doughcumentary</p>
+  <div class="wrap foot">
+    <p>© {datetime.date.today().year} Doughcumentary<br><span>{TAGLINE}</span></p>
+    <p class="foot-links"><a href="{root}articles/{ext}">บทความทั้งหมด</a><a href="{root}about/{ext}">เกี่ยวกับเพจ</a><a href="mailto:contact@doughcumentary.com">ติดต่อ</a><a href="{FB}" rel="noopener">Facebook</a></p>
   </div>
 </footer>
 </body>
@@ -229,17 +282,25 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 """
 
 
+def tag_html(p):
+    lv, tp = p['meta'].get('level', ''), p['meta'].get('topic', '')
+    if not (lv or tp):
+        return ""
+    return f'<span class="tag">{esc(lv)}</span> {esc(tp)}' if lv else esc(tp)
+
+
 def card(p, root, ext, big=False):
     href = f"{root}articles/{p['slug']}/{ext}"
-    lvl = f"{p['meta'].get('level','')} · {p['meta'].get('topic','')}".strip(" ·")
-    return f"""<a class="card{' big' if big else ''}" href="{href}">
-  <div class="thumb"><img src="{esc(p['image'])}" alt="" loading="{'eager' if big else 'lazy'}"></div>
-  <div class="card-body">
-    <p class="kicker">{esc(lvl)}{' · ' if lvl else ''}{thai_date(p['date'])}</p>
-    <h3>{esc(p['title'])}</h3>
-    <p class="excerpt">{esc(p['meta'].get('description',''))}</p>
-  </div>
-</a>"""
+    return f"""<li class="entry">
+  <a href="{href}">
+    <span class="entry-text">
+      <span class="entry-meta">{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></span>
+      <span class="entry-title">{esc(p['title'])}</span>
+      <span class="entry-desc">{esc(p['meta'].get('description',''))}</span>
+    </span>
+    <img src="{esc(p['image'])}" alt="" loading="lazy" width="240" height="160">
+  </a>
+</li>"""
 
 
 def build(preview, include_future, out_dir):
@@ -293,9 +354,8 @@ def build(preview, include_future, out_dir):
         pn += f'<a class="next" href="{root}articles/{newer["slug"]}/{ext}"><small>บทความถัดไป</small>{esc(newer["title"])}</a>' if newer else "<span></span>"
         pn += "</nav>"
         body = f"""<article class="wrap narrow article">
-  <p class="kicker"><a href="{root}articles/{ext}">Dough School</a>{' · ' + esc(lvl) if lvl else ''}</p>
+  <p class="entry-meta"><a href="{root}articles/{ext}">Dough School</a>{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
   <h1>{esc(p['title'])}</h1>
-  <p class="meta"><time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
   <figure class="hero"><img src="{esc(p['image'])}" alt="" width="1280" height="853">{credit}</figure>
   {toc_html}
   <div class="prose">
@@ -319,40 +379,33 @@ def build(preview, include_future, out_dir):
     # articles index
     root = "../"
     cards = "\n".join(card(p, root, ext) for p in posts)
-    body = f"""<section class="wrap">
+    body = f"""<section class="wrap narrow page">
   <h1 class="page-title">บทความทั้งหมด</h1>
-  <p class="lede">Dough School เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ</p>
-  <div class="grid">{cards}</div>
+  <p class="lede">เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ</p>
+  <ul class="entries">{cards}</ul>
 </section>"""
     write("articles/index.html", layout("บทความทั้งหมด", body, root=root, canonical=f"{SITE}/articles/",
                                         description=DESC, nav_active="articles", ext=ext))
 
     # home
     root = ""
-    hero_card = card(posts[0], root, ext, big=True) if posts else ""
-    rest_cards = "\n".join(card(p, root, ext) for p in posts[1:4])
+    latest = "\n".join(card(p, root, ext) for p in posts[:5])
     steps = "".join(
-        f'<li class="{"now" if lv == CURRENT_LEVEL else ""}"><span class="lv">{lv}</span>'
-        f'<span class="st"><strong>{esc(t)}</strong><small>{esc(s)}</small></span>'
-        f'{"<em>กำลังเล่าอยู่</em>" if lv == CURRENT_LEVEL else ""}</li>'
-        for lv, t, s in CURRICULUM)
-    body = f"""<section class="hero-home">
-  <div class="wrap">
-    <p class="eyebrow">Doughcumentary</p>
-    <h1>{TAGLINE}</h1>
-    <p class="lede">{DESC}</p>
-    <p class="actions"><a class="btn" href="{root}articles/{ext}">อ่านบทความ</a> <a class="btn ghost" href="{FB}" rel="noopener">ติดตามที่ Facebook</a></p>
-  </div>
+        f'<li><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
+        f'<strong>{esc(t)}</strong><small>{esc(sub)}</small></li>'
+        for lv, t, sub in CURRICULUM)
+    body = f"""<section class="wrap narrow intro">
+  <h1 class="motto"><span>Flour, water, salt, yeast.</span> <span class="later">And time.</span></h1>
+  <p class="lede">ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ</p>
 </section>
-<section class="wrap">
-  <h2 class="section-title">ล่าสุด</h2>
-  {hero_card}
-  <div class="grid">{rest_cards}</div>
+<section class="wrap narrow block" aria-labelledby="latest">
+  <div class="block-head"><h2 id="latest">บทความล่าสุด</h2><a href="{root}articles/{ext}">ดูทั้งหมด</a></div>
+  <ul class="entries">{latest}</ul>
 </section>
-<section class="wrap">
-  <h2 class="section-title">Dough School: เรียนทีละขั้น</h2>
-  <p class="lede">เราเรียงเนื้อหาเป็นลำดับ เพื่อให้ไม่ต้องข้ามขั้น แต่ละบทความเล่าเรื่องเดียว</p>
-  <ol class="steps">{steps}</ol>
+<section class="wrap narrow block" aria-labelledby="school">
+  <h2 id="school">Dough School</h2>
+  <p class="lede small">เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0</p>
+  <ol class="path">{steps}</ol>
 </section>"""
     write("index.html", layout(NAME, body, root=root, canonical=f"{SITE}/", description=DESC, ext=ext))
 
@@ -373,7 +426,7 @@ def build(preview, include_future, out_dir):
     <h2>เรื่องภาพประกอบ</h2>
     <p>ภาพในบทความส่วนใหญ่เป็นภาพสต็อกที่ใช้ได้โดยไม่ต้องขออนุญาตจาก Pexels และ Unsplash ซึ่งไม่ใช่พิซซ่าที่เราทำเอง เราจะไม่เอาภาพสต็อกมาเล่าว่าเป็นพิซซ่าของเรา เมื่อมีภาพจากการอบจริง เราจะบอกไว้ชัดเจน</p>
     <h2>ติดต่อและพูดคุย</h2>
-    <p>ถ้าเจอข้อมูลที่ผิดหรืออยากให้เล่าเรื่องไหน ทักมาได้ที่ <a href="{FB}" rel="noopener">เพจ Facebook</a></p>
+    <p>ถ้าเจอข้อมูลที่ผิด อยากให้เล่าเรื่องไหน หรืออยากติดต่อเรื่องอื่น ส่งอีเมลมาได้ที่ <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a> หรือทักมาที่<a href="{FB}" rel="noopener">เพจ Facebook</a></p>
   </div>
 </section>"""
     write("about/index.html", layout("เกี่ยวกับเพจ", body, root=root, canonical=f"{SITE}/about/",
