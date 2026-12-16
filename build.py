@@ -26,7 +26,7 @@ CURRICULUM = [
     ("L5", "พรีเฟอร์เมนต์", "Poolish และ biga"),
     ("L6", "ขึ้นรูปและอบ", "ยืดโด เตา อุณหภูมิ"),
     ("L7", "หน้าพิซซ่า", "Toppings"),
-    ("L8", "แก้ปัญหา", "Troubleshooting"),
+    ("L8", "ปัญหาต่าง ๆ", "Troubleshooting"),
 ]
 CURRENT_LEVEL = "L1"
 
