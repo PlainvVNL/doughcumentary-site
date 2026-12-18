@@ -48,7 +48,7 @@ STR = {
     "th": dict(lang="th", locale="th_TH", nav_articles="บทความ", nav_about="เกี่ยวกับ", skip="ข้ามไปที่เนื้อหา",
                menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ", privacy="นโยบายความเป็นส่วนตัว",
                toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
-               cta_btn="เล่าให้ฟังที่เพจ Facebook", articles_lede="เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ",
+               cta_btn="เล่าให้ฟังที่เพจ Facebook", discuss="อยากคุยต่อหรือถามเพิ่ม?", discuss_btn="คุยกันที่โพสต์นี้บน Facebook", discuss_page="คุยกันที่เพจ Facebook", articles_lede="เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ",
                latest="บทความล่าสุด", see_all="ดูทั้งหมด",
                school_lede="เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0",
                tagline_lede="ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ", desc=DESC, toggle="EN",
@@ -57,7 +57,7 @@ STR = {
     "en": dict(lang="en", locale="en_US", nav_articles="Articles", nav_about="About", skip="Skip to content",
                menu="Main menu", all_articles="All articles", about_page="About", contact="Contact", privacy="Privacy policy",
                toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
-               cta_btn="Tell us on our Facebook page", articles_lede="One topic at a time, in the order we learned them, from ingredients to baking.",
+               cta_btn="Tell us on our Facebook page", discuss="Want to talk it through or ask something?", discuss_btn="Join the conversation on this post on Facebook", discuss_page="Join the conversation on our Facebook page", articles_lede="One topic at a time, in the order we learned them, from ingredients to baking.",
                latest="Latest articles", see_all="See all",
                school_lede="The lessons are in order and each builds on the last. If you are new, start from L0.",
                tagline_lede="Only four ingredients. The rest is time, and understanding.", desc=DESC_EN, toggle="ไทย",
@@ -539,6 +539,13 @@ def build(preview, include_future, out_dir):
             pn += f'<a class="prev" href="{base}articles/{older["slug"]}/{ext}"><small>{S["prev"]}</small>{esc(older["title"])}</a>' if older else "<span></span>"
             pn += f'<a class="next" href="{base}articles/{newer["slug"]}/{ext}"><small>{S["next"]}</small>{esc(newer["title"])}</a>' if newer else "<span></span>"
             pn += "</nav>"
+            fbid = p["meta"].get("fb", "").strip()
+            mm = re.fullmatch(r"(\d+)_(\d+)", fbid)
+            if mm:
+                fb_link, fb_txt = f"https://www.facebook.com/{mm.group(1)}/posts/{mm.group(2)}", S["discuss_btn"]
+            else:
+                fb_link, fb_txt = FB, S["discuss_page"]
+            discuss_html = f'<aside class="discuss"><p>{S["discuss"]}</p><a class="btn" href="{fb_link}" rel="noopener">{fb_txt}</a></aside>'
             body = f"""<article class="wrap narrow article">
   <p class="entry-meta"><a href="{base}articles/{ext}">Dough School</a>{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
   <h1>{esc(p['title'])}</h1>
@@ -547,6 +554,7 @@ def build(preview, include_future, out_dir):
   <div class="prose">
 {body_html}
   </div>
+  {discuss_html}
   {src}
   {pn}
 </article>"""

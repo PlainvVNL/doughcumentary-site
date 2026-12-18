@@ -2,6 +2,7 @@ slug: flour-label-protein
 date: 2026-12-16
 image: https://images.pexels.com/photos/6287581/pexels-photo-6287581.jpeg?auto=compress&cs=tinysrgb&w=1280
 image_id: 6287581
+fb: 1412423741965281_122117220267556299
 level: L1
 topic: แป้ง
 description: ตัวเลขโปรตีนบนฉลากแป้งช่วยประมาณความแข็งแรงของโดได้คร่าว ๆ แต่ไม่ใช่ตัวเลขเดียวที่ตัดสินทุกอย่าง

@@ -1,5 +1,6 @@
 date: 2026-12-17
 image: https://images.pexels.com/photos/11292843/pexels-photo-11292843.jpeg?auto=compress&cs=tinysrgb&w=1080
+fb: 1412423741965281_122117562699556299
 level: L1
 topic: แป้ง
 ---
