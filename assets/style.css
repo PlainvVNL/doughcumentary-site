@@ -138,3 +138,5 @@ figcaption a{color:var(--muted)}
   .bar nav a[href*="facebook"]{display:none}
   .brand{font-size:18px}
 }
+.bar nav a.lang{font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:4px;padding:2px 9px;color:var(--navy)}
+.bar nav a.lang:hover{border-color:var(--navy)}

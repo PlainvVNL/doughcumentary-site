@@ -11,24 +11,89 @@ SITE = "https://doughcumentary.com"
 FB = "https://www.facebook.com/doughcumentary"
 NAME = "Doughcumentary"
 TAGLINE = "Flour, water, salt, yeast. And time."
-DESC = "วิทยาศาสตร์ของโดพิซซ่านาโปลี อธิบายให้เข้าใจง่าย เรียนรู้ไปพร้อมกันทีละเรื่อง"
+DESC = "วิทยาศาสตร์ของโดพิซซานาโปลี อธิบายให้เข้าใจง่าย เรียนรู้ไปพร้อมกันทีละเรื่อง"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CSS_VER = hashlib.sha1(open(os.path.join(ROOT, "assets", "style.css"), "rb").read()).hexdigest()[:10]
 TH_MONTHS = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน",
              "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"]
 
 CURRICULUM = [
-    ("L0", "สไตล์ของพิซซ่า", "Pizza styles"),
+    ("L0", "สไตล์ของพิซซา", "Pizza styles"),
     ("L1", "วัตถุดิบ", "แป้ง น้ำ เกลือ ยีสต์"),
     ("L2", "สูตรโดและเบเกอร์เปอร์เซ็นเทจ", "Baker's percentage"),
     ("L3", "ขั้นตอนการเตรียมโด", "ผสม นวด พับ"),
     ("L4", "การหมักและการบ่มแป้งโด", "Fermentation & maturation"),
     ("L5", "พรีเฟอร์เมนต์", "Poolish และ biga"),
     ("L6", "ขึ้นรูปและอบ", "ยืดโด เตา อุณหภูมิ"),
-    ("L7", "หน้าพิซซ่า", "Toppings"),
+    ("L7", "หน้าพิซซา", "Toppings"),
     ("L8", "ปัญหาต่าง ๆ", "Troubleshooting"),
 ]
 CURRENT_LEVEL = "L1"
+
+CURRICULUM_EN = [
+    ("L0", "Pizza styles", "Neapolitan, contemporary, NY, Roman"),
+    ("L1", "Ingredients", "Flour, water, salt, yeast"),
+    ("L2", "Dough formulas and baker's percentage", "Reading and writing a recipe"),
+    ("L3", "Preparing the dough", "Mixing, kneading, folding"),
+    ("L4", "Fermentation and maturation", "Time and temperature"),
+    ("L5", "Preferments", "Poolish and biga"),
+    ("L6", "Shaping and baking", "Stretching, ovens, temperatures"),
+    ("L7", "Toppings", "Tomatoes, cheese, moisture"),
+    ("L8", "Troubleshooting", "When the dough misbehaves"),
+]
+TOPIC_EN = {"แป้ง": "Flour", "ยีสต์": "Yeast", "เกลือ": "Salt", "น้ำ": "Water"}
+DESC_EN = "The science of Neapolitan pizza dough, explained clearly. Learn one topic at a time."
+
+STR = {
+    "th": dict(lang="th", locale="th_TH", nav_articles="บทความ", nav_about="เกี่ยวกับ", skip="ข้ามไปที่เนื้อหา",
+               menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ",
+               toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
+               cta_btn="เล่าให้ฟังที่เพจ Facebook", articles_lede="เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ",
+               latest="บทความล่าสุด", see_all="ดูทั้งหมด",
+               school_lede="เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0",
+               tagline_lede="ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ", desc=DESC, toggle="EN",
+               nf="ไม่พบหน้านี้", nf_lede="หน้าที่ค้นหาอาจย้ายหรือยังไม่เผยแพร่", home="กลับหน้าแรก",
+               about_desc="เพจเรียนรู้เรื่องโดพิซซานาโปลีโดยคนทำพิซซาที่บ้าน ไม่ใช่เชฟมืออาชีพ"),
+    "en": dict(lang="en", locale="en_US", nav_articles="Articles", nav_about="About", skip="Skip to content",
+               menu="Main menu", all_articles="All articles", about_page="About", contact="Contact",
+               toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
+               cta_btn="Tell us on our Facebook page", articles_lede="One topic at a time, in the order we learned them, from ingredients to baking.",
+               latest="Latest articles", see_all="See all",
+               school_lede="The lessons are in order and each builds on the last. If you are new, start from L0.",
+               tagline_lede="Only four ingredients. The rest is time, and understanding.", desc=DESC_EN, toggle="ไทย",
+               nf="Page not found", nf_lede="The page may have moved or may not be published yet.", home="Back to home",
+               about_desc="A page about Neapolitan pizza dough, by a home pizza maker, not a professional chef."),
+}
+
+ABOUT_EN = """<p>We make pizza at home and teach ourselves. We are not professional chefs. This page is the notebook of people who are obsessed with pizza dough and want to explain what they learn in a way that is easy to follow.</p>
+    <p>Our long-term goal is a carefully crafted Japanese-style Neapolitan pizzeria. In the short term, we want to run a small pizza delivery trial in Thailand. Along the way we will tell you what worked and what went wrong.</p>
+    <h2>How we write</h2>
+    <ul>
+      <li>Every number has a source, and we list the sources at the end of each article.</li>
+      <li>We separate what is traditional rule (such as AVPN), what is modern practice, and what is personal preference.</li>
+      <li>Technical numbers often assume a cooler climate than ours, so we always remind you to test and adjust for your own kitchen.</li>
+      <li>If we are not sure about something, we say so plainly.</li>
+    </ul>
+    <h2>About the pictures</h2>
+    <p>Most pictures in the articles are stock photos from Pexels and Unsplash that are free to use. They are not pizzas we made ourselves. We will not pass off a stock photo as our own pizza. When we have photos of our own bakes, we will say so clearly.</p>
+    <h2>Contact and conversation</h2>
+    <p>If you spot a mistake, want us to cover a topic, or want to get in touch about anything else, email <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a> or message us on our <a href="{FB}" rel="noopener">Facebook page</a>.</p>"""
+
+GLOSSARY_EN = [
+    (r"\bhydration\b", "The amount of water relative to the weight of flour. For example, 1,000 g of flour with 700 g of water is 70%."),
+    (r"\bW (?:value|rating)\b|\bW rating\b", "A number for the strength of the flour, measured with an alveograph. The higher it is, the longer the dough can ferment."),
+    (r"\bglutenin\b", "A wheat protein that gives dough its strength and elasticity."),
+    (r"\bgliadin\b", "A wheat protein that gives dough its stretch and viscosity."),
+    (r"\bgluten\b", "A protein network that lets dough stretch and trap gas. It forms when gliadin and glutenin meet water and force."),
+    (r"\bpreferment\b", "A mix of flour, water and yeast fermented ahead of time and then added to the main dough, such as biga and poolish."),
+    (r"\bbiga\b", "A low-hydration preferment that is crumbly and fairly stiff."),
+    (r"\bpoolish\b", "A liquid preferment made with equal weights of water and flour."),
+    (r"\bType 00\b|\b00 flour\b", "An Italian flour grade that is the most finely milled. The 00 describes milling (ash content), not protein."),
+    (r"\bAVPN\b", "Associazione Verace Pizza Napoletana, the association that sets the standard for traditional Neapolitan pizza."),
+    (r"\bplasmolysis\b", "Cells shrinking because water leaves them for a more concentrated solution, such as brine."),
+    (r"baker&#x27;s percentage|baker's percentage", "A way of writing recipes where every ingredient is a percentage of the flour weight, with flour as 100%."),
+    (r"\bcornicione\b", "The raised rim of the pizza that puffs up in the oven."),
+]
 
 
 EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July",
@@ -61,12 +126,14 @@ def parse_post(path):
     kept = []
     for l in lines:
         s = l.strip()
-        if s.startswith("ที่มา:"):
-            s = s[len("ที่มา:"):].strip()
-            if "ภาพประกอบ:" in s:
-                s, credit = s.split("ภาพประกอบ:", 1)
-                s = s.strip(" ·")
-                credit = credit.strip()
+        if s.startswith("ที่มา:") or s.startswith("Sources:"):
+            s = s.split(":", 1)[1].strip()
+            for mark in ("ภาพประกอบ:", "Photo:"):
+                if mark in s:
+                    s, credit = s.split(mark, 1)
+                    s = s.strip(" ·")
+                    credit = credit.strip()
+                    break
             sources = s
             continue
         if s.startswith("#") and all(t.startswith("#") for t in s.split()):
@@ -88,6 +155,19 @@ def parse_post(path):
         else:
             cur.append(l)
     sections.append(cur)
+    # a quoted subheading in the middle of a section starts a new section (no divider needed)
+    split = []
+    for sec in sections:
+        cur = []
+        for l in sec:
+            t = l.strip()
+            if t.startswith("“") and t.endswith("”") and any(x.strip() for x in cur):
+                split.append(cur)
+                cur = [l]
+            else:
+                cur.append(l)
+        split.append(cur)
+    sections = split
     out = []
     for si, sec in enumerate(sections):
         while sec and not sec[0].strip():
@@ -167,14 +247,14 @@ GLOSSARY = [
     (r"\bbiga\b", "preferment แบบน้ำน้อย ลักษณะร่วนและค่อนข้างแข็ง"),
     (r"\bpoolish\b", "preferment แบบเหลว ใช้น้ำกับแป้งน้ำหนักเท่ากัน"),
     (r"เบอร์ 00|Tipo 00", "เกรดแป้งอิตาลีที่สีละเอียดที่สุด เลข 00 บอกระดับการสี (ปริมาณเถ้า) ไม่ได้บอกปริมาณโปรตีน"),
-    (r"\bAVPN\b", "Associazione Verace Pizza Napoletana สมาคมที่กำหนดมาตรฐานพิซซ่านาโปลีแบบดั้งเดิม"),
+    (r"\bAVPN\b", "Associazione Verace Pizza Napoletana สมาคมที่กำหนดมาตรฐานพิซซานาโปลีแบบดั้งเดิม"),
     (r"\bplasmolysis\b", "การที่เซลล์หดตัวเพราะเสียน้ำออกไปสู่สารละลายที่เข้มข้นกว่า เช่น น้ำเกลือ"),
     (r"baker&#x27;s percentage|baker's percentage", "วิธีเขียนสูตรที่คิดทุกส่วนผสมเป็นเปอร์เซ็นต์ของน้ำหนักแป้ง โดยให้แป้งเป็น 100%"),
-    (r"\bcornicione\b", "ขอบพิซซ่าที่พองขึ้นระหว่างอบ"),
+    (r"\bcornicione\b", "ขอบพิซซาที่พองขึ้นระหว่างอบ"),
 ]
 
 
-def add_glossary(body_html):
+def add_glossary(body_html, glossary=None):
     """Wrap the first mention of each glossary term in paragraphs/lists (not headings or the CTA)."""
     tokens = re.split(r"(<h2[^>]*>.*?</h2>|<aside.*?</aside>|<[^>]+>)", body_html, flags=re.S)
     used, n = set(), 0
@@ -182,7 +262,7 @@ def add_glossary(body_html):
         if not tok or tok.startswith("<"):
             continue
         hits = []  # (start, end, definition) on the original text only
-        for gi, (pat, definition) in enumerate(GLOSSARY):
+        for gi, (pat, definition) in enumerate(glossary or GLOSSARY):
             if gi in used:
                 continue
             for m in re.finditer(pat, tok):
@@ -205,7 +285,8 @@ def add_glossary(body_html):
     return "".join(tokens)
 
 
-def render_article_body(post):
+def render_article_body(post, S=None, glossary=None):
+    S = S or STR["th"]
     html_parts, toc = [], []
     n = 0
     last_idx = len(post["sections"]) - 1
@@ -221,10 +302,10 @@ def render_article_body(post):
             cta = parts.pop()
             html_parts.extend(parts)
             cta_text = re.sub(r"</?p>", "", cta)
-            html_parts.append(f'<aside class="cta"><p>{cta_text}</p><a class="btn" href="{FB}" rel="noopener">เล่าให้ฟังที่เพจ Facebook</a></aside>')
+            html_parts.append(f'<aside class="cta"><p>{cta_text}</p><a class="btn" href="{FB}" rel="noopener">{S["cta_btn"]}</a></aside>')
         else:
             html_parts.extend(parts)
-    return add_glossary("\n".join(html_parts)), toc
+    return add_glossary("\n".join(html_parts), glossary), toc
 
 
 def intro_text(post):
@@ -234,26 +315,35 @@ def intro_text(post):
     return ""
 
 
-def layout(title, body, *, root, canonical, description, og_image=None, jsonld="", nav_active="", ext=""):
-    nav = [("articles/" + ext, "บทความ", "articles"), ("about/" + ext, "เกี่ยวกับ", "about")]
+def layout(title, body, *, root, canonical, description, og_image=None, jsonld="", nav_active="", ext="",
+           lang="th", alt=None, hl=None):
+    S = STR[lang]
+    base = root + ("en/" if lang == "en" else "")
+    nav = [("articles/" + ext, S["nav_articles"], "articles"), ("about/" + ext, S["nav_about"], "about")]
     nav_html = "".join(
-        f'<a href="{root}{h}"{" aria-current=\"page\"" if k == nav_active else ""}>{t}</a>' for h, t, k in nav)
+        f'<a href="{base}{h}"{" aria-current=\"page\"" if k == nav_active else ""}>{t}</a>' for h, t, k in nav)
+    # language switch: link to the same page in the other language
+    other = "th" if lang == "en" else "en"
+    toggle_href = (alt or {}).get(other, f"{root}{'' if other == 'th' else 'en/'}{'index.html' if ext else ''}")
+    toggle = f'<a class="lang" href="{toggle_href}" hreflang="{other}" lang="{other}">{S["toggle"]}</a>'
+    alts = "".join(f'<link rel="alternate" hreflang="{k}" href="{esc(v)}">' for k, v in (hl or {}).items())
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     full_title = title if title == NAME else f"{title} · {NAME}"
     return f"""<!doctype html>
-<html lang="th">
+<html lang="{S['lang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
+{alts}
 <meta property="og:type" content="{'article' if og_image else 'website'}">
 <meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">
-<meta property="og:locale" content="th_TH">
+<meta property="og:locale" content="{S['locale']}">
 {og}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
@@ -262,11 +352,11 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 {jsonld}
 </head>
 <body>
-<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
+<a class="skip" href="#main">{S['skip']}</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="{root}{'index.html' if ext else ''}">Dough<span>cumentary</span></a>
-    <nav aria-label="เมนูหลัก">{nav_html}<a href="{FB}" rel="noopener">Facebook</a></nav>
+    <a class="brand" href="{base}{'index.html' if ext else ''}">Dough<span>cumentary</span></a>
+    <nav aria-label="{S['menu']}">{nav_html}<a href="{FB}" rel="noopener">Facebook</a>{toggle}</nav>
   </div>
 </header>
 <main id="main">
@@ -275,7 +365,7 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 <footer class="site-footer">
   <div class="wrap foot">
     <p>© {datetime.date.today().year} Doughcumentary<br><span>{TAGLINE}</span></p>
-    <p class="foot-links"><a href="{root}articles/{ext}">บทความทั้งหมด</a><a href="{root}about/{ext}">เกี่ยวกับเพจ</a><a href="mailto:contact@doughcumentary.com">ติดต่อ</a><a href="{FB}" rel="noopener">Facebook</a></p>
+    <p class="foot-links"><a href="{base}articles/{ext}">{S['all_articles']}</a><a href="{base}about/{ext}">{S['about_page']}</a><a href="mailto:contact@doughcumentary.com">{S['contact']}</a><a href="{FB}" rel="noopener">Facebook</a></p>
   </div>
 </footer>
 </body>
@@ -290,8 +380,8 @@ def tag_html(p):
     return f'<span class="tag">{esc(lv)}</span> {esc(tp)}' if lv else esc(tp)
 
 
-def card(p, root, ext, big=False):
-    href = f"{root}articles/{p['slug']}/{ext}"
+def card(p, base, ext):
+    href = f"{base}articles/{p['slug']}/{ext}"
     return f"""<li class="entry">
   <a href="{href}">
     <span class="entry-text">
@@ -304,13 +394,11 @@ def card(p, root, ext, big=False):
 </li>"""
 
 
-def build(preview, include_future, out_dir):
-    ext = "index.html" if preview else ""
-    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime("%Y-%m-%d")
-    posts = []
+def load_posts(include_future, today):
     cdir = os.path.join(ROOT, "content")
+    posts = []
     for fn in sorted(os.listdir(cdir)):
-        if not fn.endswith(".txt"):
+        if not fn.endswith(".txt") or fn.endswith(".en.txt"):
             continue
         p = parse_post(os.path.join(cdir, fn))
         p["slug"] = p["meta"]["slug"]
@@ -319,8 +407,38 @@ def build(preview, include_future, out_dir):
         p["file"] = fn
         if not include_future and p["date"] > today:
             continue
+        en_path = os.path.join(cdir, fn[:-4] + ".en.txt")
+        p["en"] = None
+        if os.path.exists(en_path):
+            try:
+                e = parse_post(en_path)
+            except Exception:
+                e = None
+            body_ok = e and any((l or "").strip() for _, ls in e["sections"] for l in ls)
+            if body_ok and e["title"]:
+                m = dict(p["meta"])
+                for k in ("description", "topic"):
+                    if e["meta"].get(k):
+                        m[k] = e["meta"][k]
+                if not e["meta"].get("topic"):
+                    m["topic"] = TOPIC_EN.get(p["meta"].get("topic", ""), p["meta"].get("topic", ""))
+                if not e["meta"].get("description"):
+                    m.pop("description", None)
+                    intro = [l.strip() for l in (e["sections"][0][1] if e["sections"] else []) if l.strip()]
+                    t = " ".join(intro[:3])
+                    m["description"] = t[:140].rstrip() + ("…" if len(t) > 140 else "")
+                e["meta"] = m
+                e.update(slug=p["slug"], date=p["date"], image=p["image"], file=fn[:-4] + ".en.txt")
+                p["en"] = e
         posts.append(p)
     posts.sort(key=lambda p: (p["date"], p["file"]), reverse=True)
+    return posts
+
+
+def build(preview, include_future, out_dir):
+    ext = "index.html" if preview else ""
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime("%Y-%m-%d")
+    all_posts = load_posts(include_future, today)
 
     if os.path.exists(out_dir):
         shutil.rmtree(out_dir)
@@ -332,30 +450,46 @@ def build(preview, include_future, out_dir):
         os.makedirs(os.path.dirname(full), exist_ok=True)
         open(full, "w", encoding="utf-8").write(content)
 
-    # articles
-    for i, p in enumerate(posts):
-        body_html, toc = render_article_body(p)
-        root = "../../"
-        toc_html = ""
-        if len(toc) >= 3:
-            toc_html = '<nav class="toc" aria-label="ในบทความนี้"><p class="toc-title">ในบทความนี้</p><ol>' + "".join(
-                f'<li><a href="#{sid}">{esc(t)}</a></li>' for sid, t in toc) + "</ol></nav>"
-        credit = ""
-        if p["credit"]:
-            name = p["credit"].split("/")[0].strip()
-            pid = p["meta"].get("image_id", "")
-            link = f"https://www.pexels.com/photo/{pid}/" if pid else "https://www.pexels.com/"
-            credit = f'<figcaption>ภาพประกอบ: {esc(name)} / <a href="{link}" rel="noopener">Pexels</a></figcaption>'
-        src = f'<p class="sources"><strong>ที่มา:</strong> {esc(p["sources"])}</p>' if p["sources"] else ""
-        lvl = f"{p['meta'].get('level','')} · {p['meta'].get('topic','')}".strip(" ·")
-        newer = posts[i - 1] if i > 0 else None
-        older = posts[i + 1] if i + 1 < len(posts) else None
-        pn = '<nav class="pn">'
-        pn += f'<a class="prev" href="{root}articles/{older["slug"]}/{ext}"><small>บทความก่อนหน้า</small>{esc(older["title"])}</a>' if older else "<span></span>"
-        pn += f'<a class="next" href="{root}articles/{newer["slug"]}/{ext}"><small>บทความถัดไป</small>{esc(newer["title"])}</a>' if newer else "<span></span>"
-        pn += "</nav>"
-        body = f"""<article class="wrap narrow article">
-  <p class="entry-meta"><a href="{root}articles/{ext}">Dough School</a>{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
+    def url(lang, path):
+        return f"{SITE}/{'en/' if lang == 'en' else ''}{path}"
+
+    for lang in ("th", "en"):
+        S = STR[lang]
+        pre = "en/" if lang == "en" else ""          # output folder prefix
+        up = "../" if lang == "en" else ""           # extra levels from the language folder to site root
+        gloss = GLOSSARY_EN if lang == "en" else GLOSSARY
+        # posts available in this language (English only where a translation exists)
+        posts = []
+        for p in all_posts:
+            if lang == "th":
+                posts.append(p)
+            elif p["en"]:
+                posts.append(p["en"])
+
+        # articles
+        for i, p in enumerate(posts):
+            body_html, toc = render_article_body(p, S, gloss)
+            root = up + "../../"
+            base = root + pre
+            toc_html = ""
+            if len(toc) >= 3:
+                toc_html = f'<nav class="toc" aria-label="{S["toc"]}"><p class="toc-title">{S["toc"]}</p><ol>' + "".join(
+                    f'<li><a href="#{sid}">{esc(t)}</a></li>' for sid, t in toc) + "</ol></nav>"
+            credit = ""
+            if p["credit"]:
+                name = p["credit"].split("/")[0].strip()
+                pid = p["meta"].get("image_id", "")
+                link = f"https://www.pexels.com/photo/{pid}/" if pid else "https://www.pexels.com/"
+                credit = f'<figcaption>{S["photo"]} {esc(name)} / <a href="{link}" rel="noopener">Pexels</a></figcaption>'
+            src = f'<p class="sources"><strong>{S["sources"]}</strong> {esc(p["sources"])}</p>' if p["sources"] else ""
+            newer = posts[i - 1] if i > 0 else None
+            older = posts[i + 1] if i + 1 < len(posts) else None
+            pn = '<nav class="pn">'
+            pn += f'<a class="prev" href="{base}articles/{older["slug"]}/{ext}"><small>{S["prev"]}</small>{esc(older["title"])}</a>' if older else "<span></span>"
+            pn += f'<a class="next" href="{base}articles/{newer["slug"]}/{ext}"><small>{S["next"]}</small>{esc(newer["title"])}</a>' if newer else "<span></span>"
+            pn += "</nav>"
+            body = f"""<article class="wrap narrow article">
+  <p class="entry-meta"><a href="{base}articles/{ext}">Dough School</a>{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
   <h1>{esc(p['title'])}</h1>
   <figure class="hero"><img src="{esc(p['image'])}" alt="" width="1280" height="853">{credit}</figure>
   {toc_html}
@@ -365,58 +499,72 @@ def build(preview, include_future, out_dir):
   {src}
   {pn}
 </article>"""
-        url = f"{SITE}/articles/{p['slug']}/"
-        ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article",'
-              f'"headline":"{p["title"].replace(chr(34), "")}","datePublished":"{p["date"]}",'
-              f'"image":"{p["image"]}","inLanguage":"th",'
-              f'"author":{{"@type":"Organization","name":"{NAME}"}},'
-              f'"publisher":{{"@type":"Organization","name":"{NAME}"}},'
-              f'"mainEntityOfPage":"{url}"}}</script>')
-        write(f"articles/{p['slug']}/index.html",
-              layout(p["title"], body, root=root, canonical=url,
-                     description=p["meta"].get("description", DESC), og_image=p["image"],
-                     jsonld=ld, nav_active="articles", ext=ext))
+            canon = url(lang, f"articles/{p['slug']}/")
+            ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article",'
+                  f'"headline":"{p["title"].replace(chr(34), "")}","datePublished":"{p["date"]}",'
+                  f'"image":"{p["image"]}","inLanguage":"{lang}",'
+                  f'"author":{{"@type":"Organization","name":"{NAME}"}},'
+                  f'"publisher":{{"@type":"Organization","name":"{NAME}"}},'
+                  f'"mainEntityOfPage":"{canon}"}}</script>')
+            th_post = next((q for q in all_posts if q["slug"] == p["slug"]), None)
+            has_en = bool(th_post and th_post["en"])
+            alt = {"th": f"{SITE}/articles/{p['slug']}/", "en": f"{SITE}/en/articles/{p['slug']}/"} if has_en else {}
+            if preview:
+                alt_href = {"th": f"{root}articles/{p['slug']}/index.html"}
+                if has_en:
+                    alt_href["en"] = f"{root}en/articles/{p['slug']}/index.html"
+            else:
+                alt_href = {"th": f"/articles/{p['slug']}/", "en": f"/en/articles/{p['slug']}/"} if has_en else {}
+            tg = dict(alt_href)
+            if not has_en and lang == "th":
+                tg["en"] = f"{root}en/index.html" if preview else "/en/"
+            write(f"{pre}articles/{p['slug']}/index.html",
+                  layout(p["title"], body, root=root, canonical=canon,
+                         description=p["meta"].get("description", S["desc"]), og_image=p["image"],
+                         jsonld=ld, nav_active="articles", ext=ext, lang=lang, alt=tg, hl=alt))
 
-    # articles index
-    root = "../"
-    cards = "\n".join(card(p, root, ext) for p in posts)
-    body = f"""<section class="wrap narrow page">
-  <h1 class="page-title">บทความทั้งหมด</h1>
-  <p class="lede">เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ</p>
+        # articles index
+        root = up + "../"
+        base = root + pre
+        cards = "\n".join(card(p, base, ext) for p in posts)
+        body = f"""<section class="wrap narrow page">
+  <h1 class="page-title">{S['all_articles']}</h1>
+  <p class="lede">{S['articles_lede']}</p>
   <ul class="entries">{cards}</ul>
 </section>"""
-    write("articles/index.html", layout("บทความทั้งหมด", body, root=root, canonical=f"{SITE}/articles/",
-                                        description=DESC, nav_active="articles", ext=ext))
+        write(f"{pre}articles/index.html", layout(S["all_articles"], body, root=root, canonical=url(lang, "articles/"),
+                                                  description=S["desc"], nav_active="articles", ext=ext, lang=lang,
+                                                  alt=_pair(root, "articles/", preview), hl=_hl("articles/")))
 
-    # home
-    root = ""
-    latest = "\n".join(card(p, root, ext) for p in posts[:5])
-    steps = "".join(
-        f'<li><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
-        f'<strong>{esc(t)}</strong><small>{esc(sub)}</small></li>'
-        for lv, t, sub in CURRICULUM)
-    body = f"""<section class="wrap narrow intro">
+        # home
+        root = up
+        base = root + pre
+        latest = "\n".join(card(p, base, ext) for p in posts[:5])
+        cur = CURRICULUM_EN if lang == "en" else CURRICULUM
+        steps = "".join(
+            f'<li><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
+            f'<strong>{esc(t)}</strong><small>{esc(sub)}</small></li>'
+            for lv, t, sub in cur)
+        body = f"""<section class="wrap narrow intro">
   <h1 class="motto"><span>Flour, water, salt, yeast.</span> <span class="later">And time.</span></h1>
-  <p class="lede">ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ</p>
+  <p class="lede">{S['tagline_lede']}</p>
 </section>
 <section class="wrap narrow block" aria-labelledby="latest">
-  <div class="block-head"><h2 id="latest">บทความล่าสุด</h2><a href="{root}articles/{ext}">ดูทั้งหมด</a></div>
+  <div class="block-head"><h2 id="latest">{S['latest']}</h2><a href="{base}articles/{ext}">{S['see_all']}</a></div>
   <ul class="entries">{latest}</ul>
 </section>
 <section class="wrap narrow block" aria-labelledby="school">
   <h2 id="school">Dough School</h2>
-  <p class="lede small">เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0</p>
+  <p class="lede small">{S['school_lede']}</p>
   <ol class="path">{steps}</ol>
 </section>"""
-    write("index.html", layout(NAME, body, root=root, canonical=f"{SITE}/", description=DESC, ext=ext))
+        write(f"{pre}index.html", layout(NAME, body, root=root, canonical=url(lang, ""), description=S["desc"], ext=ext,
+                                         lang=lang, alt=_pair(root, "", preview), hl=_hl("")))
 
-    # about
-    root = "../"
-    body = f"""<section class="wrap narrow article">
-  <h1>เกี่ยวกับเพจ</h1>
-  <div class="prose">
-    <p>เราเป็นคนทำพิซซ่าที่บ้านและเรียนรู้ด้วยตัวเอง ไม่ใช่เชฟมืออาชีพ เพจนี้เลยเป็นบันทึกของคนที่หมกมุ่นกับเรื่องโดพิซซ่า และอยากอธิบายสิ่งที่เรียนรู้ให้เข้าใจง่าย</p>
-    <p>ความตั้งใจระยะยาวคืออยากมีร้านพิซซ่านาโปลีสไตล์ญี่ปุ่นที่ทำอย่างพิถีพิถัน ส่วนระยะสั้นคือทดลองทำพิซซ่าส่งในไทยแบบเล็ก ๆ ระหว่างทางเราจะเล่าทั้งสิ่งที่ได้ผลและสิ่งที่พลาด</p>
+        # about
+        root = up + "../"
+        about_th = f"""<p>เราเป็นคนทำพิซซาที่บ้านและเรียนรู้ด้วยตัวเอง ไม่ใช่เชฟมืออาชีพ เพจนี้เลยเป็นบันทึกของคนที่หมกมุ่นกับเรื่องโดพิซซา และอยากอธิบายสิ่งที่เรียนรู้ให้เข้าใจง่าย</p>
+    <p>ความตั้งใจระยะยาวคืออยากมีร้านพิซซานาโปลีสไตล์ญี่ปุ่นที่ทำอย่างพิถีพิถัน ส่วนระยะสั้นคือทดลองทำพิซซาส่งในไทยแบบเล็ก ๆ ระหว่างทางเราจะเล่าทั้งสิ่งที่ได้ผลและสิ่งที่พลาด</p>
     <h2>เรามีกติกาในการเขียนอย่างไร</h2>
     <ul>
       <li>ตัวเลขทุกตัวมีที่มา และเราบอกที่มาไว้ท้ายบทความ</li>
@@ -425,26 +573,50 @@ def build(preview, include_future, out_dir):
       <li>ถ้าเรื่องไหนยังไม่แน่ใจ เราจะบอกตรง ๆ ว่ายังไม่แน่ใจ</li>
     </ul>
     <h2>เรื่องภาพประกอบ</h2>
-    <p>ภาพในบทความส่วนใหญ่เป็นภาพสต็อกที่ใช้ได้โดยไม่ต้องขออนุญาตจาก Pexels และ Unsplash ซึ่งไม่ใช่พิซซ่าที่เราทำเอง เราจะไม่เอาภาพสต็อกมาเล่าว่าเป็นพิซซ่าของเรา เมื่อมีภาพจากการอบจริง เราจะบอกไว้ชัดเจน</p>
+    <p>ภาพในบทความส่วนใหญ่เป็นภาพสต็อกที่ใช้ได้โดยไม่ต้องขออนุญาตจาก Pexels และ Unsplash ซึ่งไม่ใช่พิซซาที่เราทำเอง เราจะไม่เอาภาพสต็อกมาเล่าว่าเป็นพิซซาของเรา เมื่อมีภาพจากการอบจริง เราจะบอกไว้ชัดเจน</p>
     <h2>ติดต่อและพูดคุย</h2>
-    <p>ถ้าเจอข้อมูลที่ผิด อยากให้เล่าเรื่องไหน หรืออยากติดต่อเรื่องอื่น ส่งอีเมลมาได้ที่ <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a> หรือทักมาที่<a href="{FB}" rel="noopener">เพจ Facebook</a></p>
+    <p>ถ้าเจอข้อมูลที่ผิด อยากให้เล่าเรื่องไหน หรืออยากติดต่อเรื่องอื่น ส่งอีเมลมาได้ที่ <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a> หรือทักมาที่<a href="{FB}" rel="noopener">เพจ Facebook</a></p>"""
+        about_body = ABOUT_EN.replace("{FB}", FB) if lang == "en" else about_th
+        body = f"""<section class="wrap narrow article">
+  <h1>{S['about_page']}</h1>
+  <div class="prose">
+    {about_body}
   </div>
 </section>"""
-    write("about/index.html", layout("เกี่ยวกับเพจ", body, root=root, canonical=f"{SITE}/about/",
-                                     description="เพจเรียนรู้เรื่องโดพิซซ่านาโปลีโดยคนทำพิซซ่าที่บ้าน ไม่ใช่เชฟมืออาชีพ", nav_active="about", ext=ext))
+        write(f"{pre}about/index.html", layout(S["about_page"], body, root=root, canonical=url(lang, "about/"),
+                                              description=S["about_desc"], nav_active="about", ext=ext, lang=lang,
+                                              alt=_pair(root, "about/", preview), hl=_hl("about/")))
 
-    # 404
-    write("404.html", layout("ไม่พบหน้านี้", """<section class="wrap narrow article"><h1>ไม่พบหน้านี้</h1>
-<p class="lede">หน้าที่ค้นหาอาจย้ายหรือยังไม่เผยแพร่</p><p><a class="btn" href="/">กลับหน้าแรก</a></p></section>""",
-                             root="/", canonical=f"{SITE}/404.html", description=DESC, ext=""))
+    # 404 (Thai)
+    S = STR["th"]
+    write("404.html", layout(S["nf"], f"""<section class="wrap narrow article"><h1>{S['nf']}</h1>
+<p class="lede">{S['nf_lede']}</p><p><a class="btn" href="/">{S['home']}</a></p></section>""",
+                             root="/", canonical=f"{SITE}/404.html", description=DESC, ext="", lang="th"))
 
     if not preview:
-        urls = [f"{SITE}/", f"{SITE}/articles/", f"{SITE}/about/"] + [f"{SITE}/articles/{p['slug']}/" for p in posts]
+        urls = [f"{SITE}/", f"{SITE}/articles/", f"{SITE}/about/", f"{SITE}/en/", f"{SITE}/en/articles/", f"{SITE}/en/about/"]
+        urls += [f"{SITE}/articles/{p['slug']}/" for p in all_posts]
+        urls += [f"{SITE}/en/articles/{p['slug']}/" for p in all_posts if p["en"]]
         write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
               "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
         write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
         write("_headers", "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
-    print(f"built {len(posts)} posts -> {out_dir} (today KST {today})")
+    n_en = sum(1 for p in all_posts if p["en"])
+    print(f"built {len(all_posts)} posts ({n_en} with English) -> {out_dir} (today KST {today})")
+
+
+def _pair(root, path, preview):
+    """Language-switch targets for a non-article page; root is the relative root of the page being written."""
+    # root already includes the extra '../' for English pages, so the Thai/English counterpart is just root-based
+    r = root
+    if preview:
+        return {"th": f"{r}{path}index.html" if path else f"{r}index.html",
+                "en": f"{r}en/{path}index.html"}
+    return {"th": f"/{path}", "en": f"/en/{path}"}
+
+
+def _hl(path):
+    return {"th": f"{SITE}/{path}", "en": f"{SITE}/en/{path}"}
 
 
 if __name__ == "__main__":

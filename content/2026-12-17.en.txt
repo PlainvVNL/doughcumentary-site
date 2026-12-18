@@ -1,0 +1,87 @@
+date: 2026-12-17
+---
+“What is a flour's W value, and why does everyone talk about it?”
+
+These days, whenever we wander into pizza-making groups on Facebook, we keep hearing the term "W value".
+W 280 here, W 350 there. At first glance it sounds like the model name of a smartphone.
+So what does this number actually mean, and what does it tell us?
+Today we want to explain what the W value really is, and how we can put it to use.
+
+—————
+
+“What is W?”
+
+The W value stands for Work, which is short for Deformation Work, meaning the energy or force needed to deform the dough.
+W tells us how much energy a dough can take before it tears, which reflects its ability in
+Water Absorption,
+Gas Retention and
+Fermentation Tolerance.
+The higher the number,
+the more water the dough structure can absorb, which suits recipes with a lot of water (high hydration),
+and the better it can hold gas, so the dough keeps the carbon dioxide (CO2) released by the yeast during fermentation, because the strong gluten traps it and stops it from escaping.
+This creates a chain reaction that leads to large air pockets and a beautifully puffy, airy crust, which fits the approach of Contemporary Neapolitan Pizza, with its emphasis on a Cornicione that puffs up like an inflatable ring.
+Finally, a greater tolerance for long fermentation means the dough can withstand long fermentations, for example a cold fermentation of 24–72 hours, without the gluten structure turning mushy or collapsing before baking.
+This lets us manage baking time more flexibly, because the “ready to bake” window (Peak Window) is wider. There is no need to bake the moment the dough has risen, since the dough does not deflate or turn too sour too quickly.
+A long fermentation also gives the enzymes in the flour and the bacteria time to break starch down into sugars and flavor compounds, which brings a more complex taste and aroma.
+And most importantly, it gives the enzymes in the flour time to work on molecules that the human digestive system cannot handle, turning them into smaller molecules that our bodies can absorb. In other words, the dough becomes easier to digest and does not leave you feeling heavy after eating.
+Ever eaten pizza at a proper pizzeria and felt you could finish a whole pie by yourself, without feeling like you were about to die afterwards?
+That is the reason.
+
+—————
+
+That said, we do not mean that a higher W value is always better.
+You have to consider what the flour is going to be used for.
+
+“Which W value suits which job?”
+
+The ranges of W values are as follows
+
+- W below 120: very weak, cannot be used for bread
+- W 120–150: weak, not suitable for baking bread (suits biscuits, wafers and cakes)
+- W 160–200: medium, can be used for bread made with the Direct Dough method
+- W 210–260: fairly strong, suits Direct Dough, as well as pizza with a short fermentation and pan pizza such as Detroit style (Hydration about 53–57%)
+- W 270–340: can be used for both Direct Dough and dough made with a preferment (Hydration range about 55–80%)
+- W 350 and above: suits long fermentation and dough made with biga or poolish
+
+—————
+
+“W value and fermentation time”
+
+As we said above, the W value affects how well the dough tolerates different fermentation times.
+We once studied a book by one of the masters of pizza. It gives a relationship between flour strength and dough fermentation time at room temperature, 19–21 °C, as follows
+
+- W above 380: can ferment for about 15–20 hours
+- W above 320: about 11–14 hours
+- W above 280: about 7–10 hours
+- W above 220: about 2–6 hours
+- W above 180: about 1–2 hours
+
+The air in our kitchens here is much hotter than that, since in Thailand outside an air-conditioned room even the low temperatures are already around 30 degrees.
+So the real fermentation time is clearly shorter, because the yeast multiplies non-stop at higher temperatures.
+That means we cannot use these numbers as they are.
+We have to test and adjust them to our own kitchen.
+In our own practice and experience, during the period when the dough has to ferment outside the fridge (before cold fermentation), we turn on the air conditioner and bring the temperature as low as we can (22–24 degrees).
+The result then does not stray too far from what the book states.
+
+—————
+
+“What if the bag does not state the W value?”
+
+Most flours sold here, and abroad too, do not state the W value on the bag.
+The first way is to look at the protein figure on the label instead,
+and estimate roughly using the method we described in the previous post.
+But the easier way is that we usually just search the flour's name on Google, the plain old way, and so far, whichever flour it was, we have always been able to find its W value.
+We have never yet met a flour whose W value we could not find online.
+
+—————
+
+In short, W is a number that helps us choose flour that matches the fermentation time and the Hydration level we intend.
+The longer the fermentation you want, or the higher the Hydration you want to use, the stronger the flour structure needs to be.
+But these numbers are only a starting point. Other factors have to be considered too, which we will get to in a later post.
+
+And you? How long do you ferment your dough now, and which flour are you using? Tell us about it.
+
+#DoughSchool #PizzaFlour #WValue #Doughcumentary
+Sources: The Perfect Pizza Dough by Fabrizio Casucci · Photo: Rukiye Demir / Pexels
+
+— Doughcumentary
