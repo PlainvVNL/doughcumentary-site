@@ -46,7 +46,7 @@ DESC_EN = "The science of Neapolitan pizza dough, explained clearly. Learn one t
 
 STR = {
     "th": dict(lang="th", locale="th_TH", nav_articles="บทความ", nav_about="เกี่ยวกับ", skip="ข้ามไปที่เนื้อหา",
-               menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ",
+               menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ", privacy="นโยบายความเป็นส่วนตัว",
                toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
                cta_btn="เล่าให้ฟังที่เพจ Facebook", articles_lede="เล่าทีละเรื่อง เรียงตามลำดับที่เรียนรู้ ตั้งแต่ส่วนผสมไปจนถึงการอบ",
                latest="บทความล่าสุด", see_all="ดูทั้งหมด",
@@ -55,7 +55,7 @@ STR = {
                nf="ไม่พบหน้านี้", nf_lede="หน้าที่ค้นหาอาจย้ายหรือยังไม่เผยแพร่", home="กลับหน้าแรก",
                about_desc="เพจเรียนรู้เรื่องโดพิซซานาโปลีโดยคนทำพิซซาที่บ้าน ไม่ใช่เชฟมืออาชีพ"),
     "en": dict(lang="en", locale="en_US", nav_articles="Articles", nav_about="About", skip="Skip to content",
-               menu="Main menu", all_articles="All articles", about_page="About", contact="Contact",
+               menu="Main menu", all_articles="All articles", about_page="About", contact="Contact", privacy="Privacy policy",
                toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
                cta_btn="Tell us on our Facebook page", articles_lede="One topic at a time, in the order we learned them, from ingredients to baking.",
                latest="Latest articles", see_all="See all",
@@ -63,6 +63,57 @@ STR = {
                tagline_lede="Only four ingredients. The rest is time, and understanding.", desc=DESC_EN, toggle="ไทย",
                nf="Page not found", nf_lede="The page may have moved or may not be published yet.", home="Back to home",
                about_desc="A page about Neapolitan pizza dough, by a home pizza maker, not a professional chef."),
+}
+
+PAGES = {
+ "th": {
+  "privacy": ("นโยบายความเป็นส่วนตัว", "นโยบายความเป็นส่วนตัวของเว็บไซต์ Doughcumentary", """<p>ปรับปรุงล่าสุด: 18 ธันวาคม 2026</p>
+    <p>เว็บไซต์นี้เป็นเว็บอ่านบทความเรื่องโดพิซซา เราเก็บข้อมูลของผู้อ่านให้น้อยที่สุด หน้านี้อธิบายว่าอะไรเกิดขึ้นบ้างเมื่อคุณเปิดเว็บ</p>
+    <h2>ข้อมูลที่เว็บเก็บ</h2>
+    <p>ตัวเว็บไม่มีระบบสมัครสมาชิก ไม่มีช่องคอมเมนต์ และไม่ตั้งคุกกี้ของตัวเอง เราไม่ขอชื่อหรืออีเมลจากผู้อ่านเพื่ออ่านบทความ</p>
+    <h2>บริการของบุคคลที่สามที่เกี่ยวข้อง</h2>
+    <ul>
+      <li><strong>Cloudflare</strong> เป็นผู้ให้บริการโฮสต์และส่งเว็บให้ผู้อ่าน Cloudflare จึงรับที่อยู่ IP และข้อมูลเบราว์เซอร์ของผู้ที่เปิดเว็บตามปกติของระบบ และให้เราดูสถิติรวมแบบไม่ระบุตัวบุคคล เช่น จำนวนการเข้าชมและประเทศ</li>
+      <li><strong>Pexels และ Unsplash</strong> ภาพประกอบในบทความโหลดมาจากเซิร์ฟเวอร์ของ Pexels ผู้ให้บริการนั้นจึงอาจเห็นที่อยู่ IP ของผู้อ่านตอนโหลดภาพ ตามนโยบายของเขาเอง</li>
+      <li><strong>Facebook</strong> ลิงก์ไปเพจ Facebook ของเราเป็นเพียงลิงก์ เมื่อคุณกดเข้าไป การใช้ข้อมูลอยู่ภายใต้นโยบายของ Facebook</li>
+    </ul>
+    <h2>โฆษณาและการวัดผลในอนาคต</h2>
+    <p>ตอนนี้เว็บไม่มีโฆษณา หากในอนาคตเราเพิ่มโฆษณา (เช่น Google AdSense) หรือเครื่องมือวัดผลที่ใช้คุกกี้ เราจะแก้หน้านี้ให้บอกว่าใช้อะไร เก็บข้อมูลอะไร และจะมีช่องให้คุณเลือกยอมรับหรือปฏิเสธก่อนเริ่มใช้งาน</p>
+    <h2>อีเมลที่ส่งมาหาเรา</h2>
+    <p>ถ้าคุณส่งอีเมลมาที่ contact@doughcumentary.com เราจะใช้อีเมลและข้อความของคุณเพื่อตอบกลับเท่านั้น และไม่นำไปขายหรือแบ่งให้ผู้อื่น</p>
+    <h2>ติดต่อเรื่องข้อมูลส่วนบุคคล</h2>
+    <p>ถ้ามีคำถามเรื่องหน้านี้ หรืออยากขอให้ลบอีเมลที่เคยส่งมา ติดต่อได้ที่ <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a></p>"""),
+  "contact": ("ติดต่อ", "ช่องทางติดต่อ Doughcumentary", """<p>ถ้าเจอข้อมูลที่ผิด อยากให้เล่าเรื่องไหน หรืออยากคุยเรื่องอื่น ติดต่อเราได้ตามนี้</p>
+    <ul>
+      <li>อีเมล: <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a></li>
+      <li>ข้อความหาเรา: <a href="{FB}" rel="noopener">เพจ Facebook Doughcumentary</a></li>
+    </ul>
+    <p>เราอ่านทุกข้อความ แต่ตอบไม่ทันทุกวัน เพราะเราทำเพจนี้ควบคู่กับงานประจำ ถ้าพบข้อมูลทางเทคนิคที่ผิด บอกที่มาของข้อมูลมาด้วยจะช่วยให้เราตรวจสอบได้เร็วขึ้น</p>"""),
+ },
+ "en": {
+  "privacy": ("Privacy policy", "Privacy policy of the Doughcumentary website", """<p>Last updated: 18 December 2026</p>
+    <p>This website is a place to read articles about pizza dough. We collect as little information about readers as we can. This page explains what happens when you open the site.</p>
+    <h2>What the site collects</h2>
+    <p>The site has no accounts, no comments and does not set cookies of its own. We do not ask for your name or email address to read an article.</p>
+    <h2>Third-party services involved</h2>
+    <ul>
+      <li><strong>Cloudflare</strong> hosts the site and delivers it to readers. In the normal course of its service, Cloudflare receives the IP address and browser details of people who open the site, and gives us aggregate statistics that do not identify individuals, such as visit counts and countries.</li>
+      <li><strong>Pexels and Unsplash:</strong> the photos in articles are loaded from Pexels' servers, so that provider may see a reader's IP address when the photos load, under its own policy.</li>
+      <li><strong>Facebook:</strong> the link to our Facebook page is only a link. If you follow it, Facebook's own policy applies.</li>
+    </ul>
+    <h2>Future advertising and measurement</h2>
+    <p>The site currently shows no ads. If we later add advertising (such as Google AdSense) or measurement tools that use cookies, we will update this page to say what is used and what data is collected, and offer a choice to accept or decline before anything starts.</p>
+    <h2>Email you send us</h2>
+    <p>If you email contact@doughcumentary.com, we use your address and message only to reply to you. We do not sell it or share it with others.</p>
+    <h2>Questions about your data</h2>
+    <p>If you have a question about this page, or want an email you sent us deleted, write to <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a>.</p>"""),
+  "contact": ("Contact", "How to contact Doughcumentary", """<p>If you spot a mistake, want us to cover a topic, or want to talk about anything else, you can reach us here.</p>
+    <ul>
+      <li>Email: <a href="mailto:contact@doughcumentary.com">contact@doughcumentary.com</a></li>
+      <li>Message us: <a href="{FB}" rel="noopener">Doughcumentary on Facebook</a></li>
+    </ul>
+    <p>We read every message but cannot always reply the same day, because we run this page alongside a full-time job. If you think a technical fact is wrong, telling us where it comes from helps us check it faster.</p>"""),
+ },
 }
 
 ABOUT_EN = """<p>We make pizza at home and teach ourselves. We are not professional chefs. This page is the notebook of people who are obsessed with pizza dough and want to explain what they learn in a way that is easy to follow.</p>
@@ -365,7 +416,7 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 <footer class="site-footer">
   <div class="wrap foot">
     <p>© {datetime.date.today().year} Doughcumentary<br><span>{TAGLINE}</span></p>
-    <p class="foot-links"><a href="{base}articles/{ext}">{S['all_articles']}</a><a href="{base}about/{ext}">{S['about_page']}</a><a href="mailto:contact@doughcumentary.com">{S['contact']}</a><a href="{FB}" rel="noopener">Facebook</a></p>
+    <p class="foot-links"><a href="{base}articles/{ext}">{S['all_articles']}</a><a href="{base}about/{ext}">{S['about_page']}</a><a href="{base}contact/{ext}">{S['contact']}</a><a href="{base}privacy/{ext}">{S['privacy']}</a><a href="{FB}" rel="noopener">Facebook</a></p>
   </div>
 </footer>
 </body>
@@ -587,6 +638,18 @@ def build(preview, include_future, out_dir):
                                               description=S["about_desc"], nav_active="about", ext=ext, lang=lang,
                                               alt=_pair(root, "about/", preview), hl=_hl("about/")))
 
+        for key in ("privacy", "contact"):
+            ttl, desc, html_body = PAGES[lang][key]
+            pbody = f"""<section class="wrap narrow article">
+  <h1>{ttl}</h1>
+  <div class="prose">
+    {html_body.replace("{FB}", FB)}
+  </div>
+</section>"""
+            write(f"{pre}{key}/index.html", layout(ttl, pbody, root=root, canonical=url(lang, f"{key}/"),
+                                                  description=desc, nav_active="", ext=ext, lang=lang,
+                                                  alt=_pair(root, f"{key}/", preview), hl=_hl(f"{key}/")))
+
     # 404 (Thai)
     S = STR["th"]
     write("404.html", layout(S["nf"], f"""<section class="wrap narrow article"><h1>{S['nf']}</h1>
@@ -594,7 +657,7 @@ def build(preview, include_future, out_dir):
                              root="/", canonical=f"{SITE}/404.html", description=DESC, ext="", lang="th"))
 
     if not preview:
-        urls = [f"{SITE}/", f"{SITE}/articles/", f"{SITE}/about/", f"{SITE}/en/", f"{SITE}/en/articles/", f"{SITE}/en/about/"]
+        urls = [f"{SITE}/", f"{SITE}/articles/", f"{SITE}/about/", f"{SITE}/en/", f"{SITE}/en/articles/", f"{SITE}/en/about/", f"{SITE}/privacy/", f"{SITE}/contact/", f"{SITE}/en/privacy/", f"{SITE}/en/contact/"]
         urls += [f"{SITE}/articles/{p['slug']}/" for p in all_posts]
         urls += [f"{SITE}/en/articles/{p['slug']}/" for p in all_posts if p["en"]]
         write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
