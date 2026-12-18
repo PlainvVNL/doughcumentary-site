@@ -49,7 +49,7 @@ STR = {
                menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ", privacy="นโยบายความเป็นส่วนตัว",
                toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
                cta_btn="เล่าให้ฟังที่เพจ Facebook", discuss="อยากคุยต่อหรือถามเพิ่ม?", discuss_btn="คุยกันที่โพสต์นี้บน Facebook", discuss_page="คุยกันที่เพจ Facebook", articles_lede="Notes from the bench.",
-               latest="บทความล่าสุด", see_all="ดูทั้งหมด",
+               latest="บทความล่าสุด", see_all="ดูทั้งหมด", lv_all="ทั้งหมด", lv_label="เลือกตามหมวด", lv_empty="หมวดนี้ยังไม่มีบทความ เราจะเพิ่มเมื่อเรียนรู้ถึงเรื่องนี้", lv_title="หมวด",
                school_lede="เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0",
                tagline_lede="ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ", desc=DESC, toggle="EN",
                nf="ไม่พบหน้านี้", nf_lede="หน้าที่ค้นหาอาจย้ายหรือยังไม่เผยแพร่", home="กลับหน้าแรก",
@@ -58,7 +58,7 @@ STR = {
                menu="Main menu", all_articles="All articles", about_page="About", contact="Contact", privacy="Privacy policy",
                toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
                cta_btn="Tell us on our Facebook page", discuss="Want to talk it through or ask something?", discuss_btn="Join the conversation on this post on Facebook", discuss_page="Join the conversation on our Facebook page", articles_lede="Notes from the bench.",
-               latest="Latest articles", see_all="See all",
+               latest="Latest articles", see_all="See all", lv_all="All", lv_label="Browse by level", lv_empty="No articles in this level yet. We will add them as we get to it.", lv_title="Level",
                school_lede="The lessons are in order and each builds on the last. If you are new, start from L0.",
                tagline_lede="Only four ingredients. The rest is time, and understanding.", desc=DESC_EN, toggle="ไทย",
                nf="Page not found", nf_lede="The page may have moved or may not be published yet.", home="Back to home",
@@ -424,10 +424,12 @@ def layout(title, body, *, root, canonical, description, og_image=None, jsonld="
 """
 
 
-def tag_html(p):
+def tag_html(p, base=None, ext=""):
     lv, tp = p['meta'].get('level', ''), p['meta'].get('topic', '')
     if not (lv or tp):
         return ""
+    if lv and base is not None:
+        return f'<a class="tag" href="{base}levels/{lv}/{ext}">{esc(lv)}</a> {esc(tp)}'
     return f'<span class="tag">{esc(lv)}</span> {esc(tp)}' if lv else esc(tp)
 
 
@@ -547,7 +549,7 @@ def build(preview, include_future, out_dir):
                 fb_link, fb_txt = FB, S["discuss_page"]
             discuss_html = f'<aside class="discuss"><p>{S["discuss"]}</p><a class="btn" href="{fb_link}" rel="noopener">{fb_txt}</a></aside>'
             body = f"""<article class="wrap narrow article">
-  <p class="entry-meta"><a href="{base}articles/{ext}">Dough School</a>{tag_html(p)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
+  <p class="entry-meta"><a href="{base}articles/{ext}">Dough School</a>{tag_html(p, base, ext)}<time datetime="{p['date']}">{thai_date(p['date'])}</time></p>
   <h1>{esc(p['title'])}</h1>
   <figure class="hero"><img src="{esc(p['image'])}" alt="" width="1280" height="853">{credit}</figure>
   {toc_html}
@@ -586,14 +588,42 @@ def build(preview, include_future, out_dir):
         root = up + "../"
         base = root + pre
         cards = "\n".join(card(p, base, ext) for p in posts)
+        cur_lv = CURRICULUM_EN if lang == "en" else CURRICULUM
+
+        def lvnav(active, base=base):
+            items = [f'<a href="{base}articles/{ext}"' + (' aria-current="page"' if active == "" else "") + f'>{S["lv_all"]}</a>']
+            for lv, t, _ in cur_lv:
+                n = sum(1 for q in posts if q["meta"].get("level") == lv)
+                items.append(f'<a href="{base}levels/{lv}/{ext}"' + (' aria-current="page"' if active == lv else "")
+                             + f' title="{esc(t)}">{lv}<span>{esc(t)}</span></a>')
+            return f'<nav class="lvnav" aria-label="{S["lv_label"]}">' + "".join(items) + "</nav>"
+
         body = f"""<section class="wrap narrow page">
   <h1 class="page-title">{S['all_articles']}</h1>
   <p class="lede">{S['articles_lede']}</p>
+  {lvnav("")}
   <ul class="entries">{cards}</ul>
 </section>"""
         write(f"{pre}articles/index.html", layout(S["all_articles"], body, root=root, canonical=url(lang, "articles/"),
                                                   description=S["desc"], nav_active="articles", ext=ext, lang=lang,
                                                   alt=_pair(root, "articles/", preview), hl=_hl("articles/")))
+
+        # level pages (always built, even when empty)
+        for lv, t, sub in cur_lv:
+            lroot = root + "../"
+            lbase = lroot + pre
+            lp = [q for q in posts if q["meta"].get("level") == lv]
+            lcards = "\n".join(card(q, lbase, ext) for q in lp) if lp else f'<p class="lede small">{S["lv_empty"]}</p>'
+            lbody = f"""<section class="wrap narrow page">
+  <p class="entry-meta"><a href="{lbase}articles/{ext}">{S['all_articles']}</a></p>
+  <h1 class="page-title"><span class="tag">{lv}</span> {esc(t)}</h1>
+  <p class="lede">{esc(sub)}</p>
+  {lvnav(lv, lbase)}
+  <ul class="entries">{lcards}</ul>
+</section>"""
+            write(f"{pre}levels/{lv}/index.html", layout(f"{lv} {t}", lbody, root=lroot, canonical=url(lang, f"levels/{lv}/"),
+                                                         description=f"{lv} {t}: {sub}", nav_active="articles", ext=ext, lang=lang,
+                                                         alt=_pair(lroot, f"levels/{lv}/", preview), hl=_hl(f"levels/{lv}/")))
 
         # home
         root = up
@@ -602,7 +632,7 @@ def build(preview, include_future, out_dir):
         cur = CURRICULUM_EN if lang == "en" else CURRICULUM
         steps = "".join(
             f'<li><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
-            f'<strong>{esc(t)}</strong><small>{esc(sub)}</small></li>'
+            f'<strong><a href="{base}levels/{lv}/{ext}">{esc(t)}</a></strong><small>{esc(sub)}</small></li>'
             for lv, t, sub in cur)
         body = f"""<section class="wrap narrow intro">
   <h1 class="motto"><span>Flour, water, salt, yeast.</span> <span class="later">And time.</span></h1>
@@ -668,6 +698,11 @@ def build(preview, include_future, out_dir):
         urls = [f"{SITE}/", f"{SITE}/articles/", f"{SITE}/about/", f"{SITE}/en/", f"{SITE}/en/articles/", f"{SITE}/en/about/", f"{SITE}/privacy/", f"{SITE}/contact/", f"{SITE}/en/privacy/", f"{SITE}/en/contact/"]
         urls += [f"{SITE}/articles/{p['slug']}/" for p in all_posts]
         urls += [f"{SITE}/en/articles/{p['slug']}/" for p in all_posts if p["en"]]
+        for lv, _, _ in CURRICULUM:
+            if any(p["meta"].get("level") == lv for p in all_posts):
+                urls.append(f"{SITE}/levels/{lv}/")
+            if any(p["en"] and p["meta"].get("level") == lv for p in all_posts):
+                urls.append(f"{SITE}/en/levels/{lv}/")
         write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
               "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
         write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")

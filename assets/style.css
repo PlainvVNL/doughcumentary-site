@@ -143,3 +143,14 @@ figcaption a{color:var(--muted)}
 
 .discuss{margin:2.2rem 0 1.6rem;padding:1.1rem 1.25rem;border:1px solid var(--rule,#d8dee9);border-radius:6px;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center;justify-content:space-between}
 .discuss p{margin:0;font-weight:600}
+
+.lvnav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.lvnav a{display:inline-flex;gap:7px;align-items:baseline;font:600 13.5px/1 var(--sans);color:var(--navy);background:var(--wash);border-radius:999px;padding:8px 12px;text-decoration:none}
+.lvnav a span{font-weight:400;color:var(--muted);font-size:13px}
+.lvnav a:hover{text-decoration:underline}
+.lvnav a[aria-current="page"]{background:var(--navy);color:#fff}
+.lvnav a[aria-current="page"] span{color:#dbe3f5}
+a.tag{text-decoration:none}
+.path a{color:inherit;text-decoration:none}
+.path a:hover{text-decoration:underline}
+.page-title .tag{vertical-align:middle;margin-right:6px}
