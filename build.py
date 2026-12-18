@@ -49,7 +49,7 @@ STR = {
                menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ", privacy="นโยบายความเป็นส่วนตัว",
                toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
                cta_btn="เล่าให้ฟังที่เพจ Facebook", discuss="อยากคุยต่อหรือถามเพิ่ม?", discuss_btn="คุยกันที่โพสต์นี้บน Facebook", discuss_page="คุยกันที่เพจ Facebook", articles_lede="Notes from the bench.",
-               latest="บทความล่าสุด", see_all="ดูทั้งหมด", lv_all="ทั้งหมด", lv_label="เลือกตามหมวด", lv_empty="หมวดนี้ยังไม่มีบทความ เราจะเพิ่มเมื่อเรียนรู้ถึงเรื่องนี้", lv_title="หมวด",
+               latest="บทความล่าสุด", see_all="ดูทั้งหมด", lv_all="ทั้งหมด", lv_n="{n} เรื่อง", lv_n1="{n} เรื่อง", lv_none="ยังไม่มีบทความ", lv_label="เลือกตามหมวด", lv_empty="หมวดนี้ยังไม่มีบทความ เราจะเพิ่มเมื่อเรียนรู้ถึงเรื่องนี้", lv_title="หมวด",
                school_lede="เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0",
                tagline_lede="ส่วนผสมมีแค่สี่อย่าง ที่เหลือคือเวลา และความเข้าใจ", desc=DESC, toggle="EN",
                nf="ไม่พบหน้านี้", nf_lede="หน้าที่ค้นหาอาจย้ายหรือยังไม่เผยแพร่", home="กลับหน้าแรก",
@@ -58,7 +58,7 @@ STR = {
                menu="Main menu", all_articles="All articles", about_page="About", contact="Contact", privacy="Privacy policy",
                toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
                cta_btn="Tell us on our Facebook page", discuss="Want to talk it through or ask something?", discuss_btn="Join the conversation on this post on Facebook", discuss_page="Join the conversation on our Facebook page", articles_lede="Notes from the bench.",
-               latest="Latest articles", see_all="See all", lv_all="All", lv_label="Browse by level", lv_empty="No articles in this level yet. We will add them as we get to it.", lv_title="Level",
+               latest="Latest articles", see_all="See all", lv_all="All", lv_n="{n} articles", lv_n1="{n} article", lv_none="No articles yet", lv_label="Browse by level", lv_empty="No articles in this level yet. We will add them as we get to it.", lv_title="Level",
                school_lede="The lessons are in order and each builds on the last. If you are new, start from L0.",
                tagline_lede="Only four ingredients. The rest is time, and understanding.", desc=DESC_EN, toggle="ไทย",
                nf="Page not found", nf_lede="The page may have moved or may not be published yet.", home="Back to home",
@@ -630,10 +630,13 @@ def build(preview, include_future, out_dir):
         base = root + pre
         latest = "\n".join(card(p, base, ext) for p in posts[:5])
         cur = CURRICULUM_EN if lang == "en" else CURRICULUM
-        steps = "".join(
-            f'<li><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
-            f'<strong><a href="{base}levels/{lv}/{ext}">{esc(t)}</a></strong><small>{esc(sub)}</small></li>'
-            for lv, t, sub in cur)
+        def _steps_li(lv, t, sub):
+            n = sum(1 for q in posts if q["meta"].get("level") == lv)
+            cnt = S["lv_none"] if n == 0 else (S["lv_n1"] if n == 1 else S["lv_n"]).format(n=n)
+            cls = ' class="empty"' if n == 0 else ""
+            return (f'<li{cls}><span class="dot" aria-hidden="true"></span><span class="lv">{lv}</span>'
+                    f'<strong><a href="{base}levels/{lv}/{ext}">{esc(t)}</a><em> · {cnt}</em></strong><small>{esc(sub)}</small></li>')
+        steps = "".join(_steps_li(lv, t, sub) for lv, t, sub in cur)
         body = f"""<section class="wrap narrow intro">
   <h1 class="motto"><span>Flour, water, salt, yeast.</span> <span class="later">And time.</span></h1>
   <p class="lede">{S['tagline_lede']}</p>

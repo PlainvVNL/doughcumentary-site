@@ -154,3 +154,7 @@ a.tag{text-decoration:none}
 .path a{color:inherit;text-decoration:none}
 .path a:hover{text-decoration:underline}
 .page-title .tag{vertical-align:middle;margin-right:6px}
+
+.path strong em{font-style:normal;font-weight:400;color:var(--muted);font-size:15px}
+.path li.empty{opacity:.5}
+.path li.empty .dot{background:var(--line)}
