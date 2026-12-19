@@ -1,7 +1,7 @@
 date: 2026-12-19
 image: https://images.pexels.com/photos/7236009/pexels-photo-7236009.jpeg?auto=compress&cs=tinysrgb&w=1080
 level: L1
-topic: น้ำ:
+topic: น้ำ
 fb: 1412423741965281_122118407721556299
 ---
 “น้ำที่ใช้ผสมโด อุ่นหรือเย็น ต่างกันอย่างไร?”
