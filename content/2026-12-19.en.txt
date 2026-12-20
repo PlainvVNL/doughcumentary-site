@@ -2,47 +2,43 @@ date: 2026-12-19
 ---
 “Does warm or cold water make a difference when mixing dough?”
 
-A recipe just says “650 g water”.
-But it rarely says what temperature that water should be.
+Recipes only say what percentage of water to use per 100% flour.
+But they rarely say what temperature that water should be.
 Even though this number affects the yeast from the very first minute of mixing.
 
 —————
 
-“Water temperature and yeast”
+“How water temperature relates to dough temperature after mixing”
 
-Very roughly,
-- Water warmer than about 27 °C makes the yeast start working quickly right away
-- Water colder than about 10 °C slows the yeast down
-- Water hotter than about 60 °C can kill the yeast outright
-The range in between is where the yeast works normally and where we can stay in control.
+The relationship between water temperature (Water Temperature) and final dough temperature (Final Dough Temperature) is one of the most important principles in making dough.
+Water is the one variable you can control and adjust most easily, to make up for the heat from the other factors.
 
-—————
+In dough preparation, the goal is to keep the temperature of the dough at the end of mixing in the best range, which is around 23°C – 26°C.
 
-“Hot weather like ours”
+In reality, though, dough is not made from water alone.
+The final temperature of the dough comes from the combined heat of 4 main factors:
 
-The numbers above assume a climate cooler than ours.
-In a kitchen where the room temperature is already high, tap water may not be as cool as those numbers assume.
-And the dough may warm up faster than expected.
-The most direct approach is to get a thermometer and measure the water we actually use.
-Then note down what the water temperature was that day and how the dough turned out.
+1. Room temperature (Room Temp)
+2. Flour temperature (Flour Temp)
+3. Heat from mixing (Friction Factor) [friction from the mixer (especially a spiral mixer or a high-speed food processor) builds up heat in the dough very quickly] and
+4. Water temperature (Water Temp)
 
-—————
+As you can see, factors 1-3 are harder to control.
+For example, lowering the room temperature takes an air conditioner, which cannot bring it down very far.
+But controlling the temperature of the water you use is much easier.
 
-“More water, less water, different speed”
+In some cases we can use ice-cold water or ice to make up for the heat from the other factors, for example in Thailand, where it is hot almost all year, or to offset the heat from the mixer (Friction Factor).
+Ice-cold water or ice "absorbs" this excess heat, so that when mixing is done the dough is not too hot and the yeast stays slow.
 
-Another thing about water is the amount.
-Dough with more water makes the yeast work faster, gives more bubbles, and produces more steam when baking.
-Dough with less water is the opposite.
-
-Hydration is the amount of water relative to the weight of flour.
-For example, 1,000 g of flour with 700 g of water is 70% hydration.
+If the final dough temperature goes above 26–28°C, the yeast becomes overexcited, like it is throwing a wild Yeast Party,
+and starts eating sugar and producing gas too early, while the dough is still in the mixer. This throws the dough structure out of balance and leads to over-fermentation (Over-fermented) before its time,
+or leaves a sour taste and a fermentation aroma that is less complex than what cold fermentation (Cold Fermentation) is meant to give.
 
 —————
 
-In short, water is one of the easiest variables to adjust when controlling how fast the dough moves.
-But these numbers are only a starting point. You have to measure in your own kitchen to really know.
+In short
 
-Do you mix your dough with cool water, room-temperature water, or ice-cold water, and have you noticed a difference?
+Cold water is not there to make the dough ice-cold. It is there to cancel out the heat from the mixer and the weather, so the dough comes out of the machine at exactly the right temperature, in the 23–25°C range.
 
 #DoughSchool #WaterTemperature #NeapolitanPizza #Doughcumentary
 

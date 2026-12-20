@@ -1,20 +1,23 @@
 date: 2026-12-19
 ---
-“Does salt really kill yeast, and why do recipes still use it?”
+“Does salt really kill yeast?”
 
-The phrase “salt kills yeast” is heard so often it sounds like a rule.
+When we first started practicing pizza, we watched a huge number of YouTube clips.
+They were all foreign channels, because nobody in Thailand makes this kind of content.
+We heard the same sentence in many clips, “Salt kills yeast”, as if they had all graduated from the same school.
 But if salt really kills yeast, why does every pizza dough recipe contain salt?
+Let’s look at the scientific facts.
 
 —————
 
 “Salt draws water out of yeast cells”
 
-Yeast is a single-celled organism wrapped in a thin membrane.
-When the cell meets concentrated salt water, the water inside is pulled out.
+In biological terms, yeast is a single-celled organism wrapped in a thin membrane.
+When the cell meets concentrated salt water, the water inside the cell is pulled out.
 The cell shrinks and dehydrates.
 If this goes on for long or the solution is very concentrated, the cell can die.
-This shrinking of cells from water loss is called plasmolysis,
-and it is where the saying “salt kills yeast” comes from.
+This shrinking of cells from water loss has a biological name, plasmolysis,
+and it is where the saying “Salt kills yeast.” comes from.
 
 So yeast and salt should not touch each other directly.
 
@@ -23,30 +26,47 @@ So yeast and salt should not touch each other directly.
 “But salt is useful”
 
 Salt has several jobs in dough, namely
+
 - It improves flavor
 - It makes the crumb whiter
 - It slows excess fermentation
 - It makes the crust color deeper
 - It helps the gluten become stronger
+
 So salt is more of a fermentation controller than a destroyer.
 
 —————
 
 “How to add salt”
 
-There are two main ways
-- The first is to add the salt later, once the yeast has started working (in Neapolitan recipes that add salt at the second mixing)
-- The second is to dissolve the salt in the water first, to slow the yeast during room-temperature fermentation
+In general there are two main ways to add salt.
 
-If you dissolve the salt in the water, add it after mixing for a few minutes, and use fine-grained salt.
-If you sprinkle salt onto a lump of fresh yeast, you can actually see the yeast losing water.
+- The first is to add the salt at the mixing stage, when the yeast has not started working yet
+- The second is to add the salt later, once the yeast has started working, by adding it at the second mixing
+
+We use the first way, and we believe many of you reading this use the same one, since it is the simplest.
+But the key point is the order in which the salt goes in.
+
+Most people might dissolve the yeast in water and mix the salt straight into it.
+That is exactly where "Salt kills yeast." becomes true.
+
+The right way is to dissolve the salt in water and set it aside in its own container, dissolve the yeast in water in another container, and then add the ingredients in this order:
+
+1. Flour
+2. The water with the dissolved yeast (about 80%)
+3. Extra Virgin Olive Oil (if it is in the recipe)
+4. Salt
+5. The remaining 20% of the water
+
+Between steps 3 and 4, we normally add the salt at around minute 5-6 after mixing starts, following the method recommended by The Perfect Pizza Dough, the book we use as our trusted guide.
+Following this gives us dough that rises and has a strong gluten network, as it should, because this method keeps the yeast from touching salt directly, which would kill it or slow it down a lot.
 
 —————
 
-In short, salt is not the enemy of yeast, it is the pacemaker.
-The problem is letting salt touch the yeast directly at the start.
+In short, salt is not the enemy of yeast. Used correctly, it sets the rhythm of fermentation.
+The problem is only letting salt touch the yeast "directly" at the start.
 
-At what point in mixing do you add the salt, and have you ever tried changing the order?
+And you, at what point in mixing do you add the salt? Try this approach and see :)
 
 #DoughSchool #Salt #Yeast #Doughcumentary
 

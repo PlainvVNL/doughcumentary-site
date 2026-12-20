@@ -6,7 +6,6 @@ You open a pizza recipe and it says “2 g fresh yeast”.
 But all you have in the kitchen is a small packet of dry yeast.
 How much should you use?
 
-This question comes up a lot.
 So today we would like to look at how each type of yeast differs and how to convert the numbers.
 
 —————
@@ -17,10 +16,10 @@ Almost all the yeast used for bread and pizza is the same species, Saccharomyces
 What differs is how it is produced, how much moisture remains, and the coating on the granules.
 
 - Fresh yeast is a moist block and has to be kept in the fridge
-- Active dry yeast is dry granules, traditionally dissolved in warm water at about 35–40 °C before use
-- Instant yeast has finer granules and can be mixed straight into the flour
+- Dry yeast (active dry yeast) is dry granules and has to be dissolved in warm water at about 35–40 °C before use (it has been improved so much these days that it may no longer need to be dissolved in water first)
+- Instant dry yeast (instant yeast) has finer granules and can be mixed straight into the flour
 
-Today many brands of active dry yeast make the granules smaller, so some sources say there is no need to dissolve it in water first.
+Today many brands of dry yeast make the granules smaller, so some sources say there is no need to dissolve it in water first.
 Instant yeast can go straight into the flour, but avoid pouring it directly into ice-cold water.
 
 —————
@@ -30,15 +29,15 @@ Instant yeast can go straight into the flour, but avoid pouring it directly into
 Because dry yeast contains less water, you use a smaller weight than fresh yeast.
 The commonly used multipliers are roughly
 
-- Active dry yeast ≈ fresh yeast × 0.4
+- Dry yeast ≈ fresh yeast × 0.4
 - Instant yeast ≈ fresh yeast × 0.33–0.4
 
 For example, if a recipe calls for 2 g fresh yeast,
-switching to active dry yeast means about 0.8 g,
+switching to dry yeast means about 0.8 g,
 and switching to instant yeast means about 0.66–0.8 g.
 
 The multiplier for instant yeast differs between sources.
-Some say 0.33, and some say to use the same ratio as active dry yeast.
+Some say 0.33, and some say to use the same ratio as dry yeast.
 So always go by the instructions on the label of the brand you use.
 
 —————
@@ -48,8 +47,8 @@ So always go by the instructions on the label of the brand you use.
 Pizza recipes built around long fermentation often use less than 1 g of yeast.
 Ordinary measuring spoons can hardly tell differences at this level.
 
-If you are serious about making dough,
-a digital scale accurate to 0.01 g is a “necessity” more than a toy.
+If you are serious about making dough, a digital scale accurate to 0.01 g is a “necessity”
+that you can buy on Shopee or Lazada for a few hundred baht.
 
 —————
 

@@ -265,15 +265,25 @@ def render_block(lines):
                 parts.append("<p>" + esc(" ".join(para)) + "</p>")
                 para.clear()
 
+        kind = []
+
         def flush_l():
             if items:
-                parts.append("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>")
+                tag = kind[0] if kind else "ul"
+                parts.append(f"<{tag}>" + "".join(f"<li>{esc(x)}</li>" for x in items) + f"</{tag}>")
                 items.clear()
+                kind.clear()
 
         for l in b:
-            if l.startswith("- "):
+            m_ol = re.match(r"\d+\.\s+(.*)", l)
+            if l.startswith("- ") or m_ol:
+                tag = "ol" if m_ol else "ul"
                 flush_p()
-                items.append(l[2:].strip())
+                if kind and kind[0] != tag:
+                    flush_l()
+                if not kind:
+                    kind.append(tag)
+                items.append(m_ol.group(1).strip() if m_ol else l[2:].strip())
             else:
                 flush_l()
                 para.append(l)

@@ -93,7 +93,7 @@ figcaption a{color:var(--muted)}
 .prose{color:var(--ink)}
 .prose p{margin:0 0 1.25em}
 .prose h2{font-size:21px;line-height:1.5;margin:2.2em 0 .7em;color:var(--ink)}
-.prose ul{padding-left:1.3em;margin:0 0 1.4em}
+.prose ul,.prose ol{padding-left:1.3em;margin:0 0 1.4em}
 .prose li{margin:.35em 0;padding-left:.2em}
 .prose li::marker{color:var(--muted)}
 .cta{margin:2.6em 0 0;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}

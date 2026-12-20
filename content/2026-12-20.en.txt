@@ -2,35 +2,25 @@ date: 2026-12-20
 ---
 “How much salt is just right?”
 
-Yesterday we said that salt controls the yeast.
+Yesterday we said that salt affects how yeast multiplies.
 Today let's look at the numbers.
 Because the most common question is “how much salt should I use?”
 
 —————
 
-“The numbers people use”
+“The numbers people commonly use”
 
-The recommended salt is 2–2.5% of the flour weight.
-And in summer, when dough ferments fast, it can be raised to around 2.8% or 3%, which is an edge case.
-The reason is that salt helps keep fermentation from running too fast.
+The salt recommended in various books is 2–2.5% of the flour weight.
+But different environments may mean the amount of salt in a recipe has to be adjusted.
 
-As for Neapolitan recipes, if you calculate from the flour and salt weights in the actual recipe, the salt comes to about 2.0–3.0% of the flour weight.
-(Some recipes say about 1.5%, but that is measured against the weight of all ingredients together, not against flour.)
+In summer, when the dough ferments fast because yeast likes warm temperatures, you may raise the salt to around 2.8% or 3%, which is an edge case.
 
-—————
+The reason is that salt affects yeast at the cellular level
+and helps keep fermentation from running too fast.
 
-“Why not less, or more?”
-
-A very small amount of salt, around 0.5%, is still friendly to yeast.
-But as much as about 5% should be avoided, because the yeast will produce less gas.
-
-—————
-
-“What matters most is the comparison with flour”
-
-When reading a recipe, check what the percentage is relative to.
-2% salt relative to flour is not the same as 2% relative to the whole dough.
-We will cover this in detail when we get to dough formulas (baker's percentage) in Dough School later this month.
+You can lower the salt a little, but it may affect the flavor.
+That said, a very small amount of salt, around 0.5%, is still friendly to yeast's multiplying without causing any problems.
+On the other hand, you should avoid raising the salt to as much as 5%, because the yeast will produce less gas.
 
 —————
 
@@ -41,6 +31,6 @@ What percentage of the flour is the salt in your recipe? Try calculating it and 
 
 #DoughSchool #Salt #NeapolitanPizza #Doughcumentary
 
-Sources: The Perfect Pizza Dough by Fabrizio Casucci and Mastering Pizza by Marc Vetri and David Joachim · Photo: Maria Petersson / Pexels
+Sources: The Perfect Pizza Dough by Fabrizio Casucci · Photo: Maria Petersson / Pexels
 
 — Doughcumentary
