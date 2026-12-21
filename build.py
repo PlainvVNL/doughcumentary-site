@@ -47,7 +47,7 @@ DESC_EN = "The science of Neapolitan pizza dough, explained clearly. Learn one t
 STR = {
     "th": dict(lang="th", locale="th_TH", nav_articles="บทความ", nav_about="เกี่ยวกับ", skip="ข้ามไปที่เนื้อหา",
                menu="เมนูหลัก", all_articles="บทความทั้งหมด", about_page="เกี่ยวกับเพจ", contact="ติดต่อ", privacy="นโยบายความเป็นส่วนตัว",
-               toc="ในบทความนี้", sources="ที่มา:", photo="ภาพประกอบ:", prev="บทความก่อนหน้า", next="บทความถัดไป",
+               toc="ในบทความนี้", sources="References:", photo="Image Credit:", prev="บทความก่อนหน้า", next="บทความถัดไป",
                cta_btn="เล่าให้ฟังที่เพจ Facebook", discuss="อยากคุยต่อหรือถามเพิ่ม?", discuss_btn="คุยกันที่โพสต์นี้บน Facebook", discuss_page="คุยกันที่เพจ Facebook", articles_lede="Notes from the bench.",
                latest="บทความล่าสุด", see_all="ดูทั้งหมด", lv_all="ทั้งหมด", lv_n="{n} เรื่อง", lv_n1="{n} เรื่อง", lv_none="ยังไม่มีบทความ", lv_label="เลือกตามหมวด", lv_empty="หมวดนี้ยังไม่มีบทความ เราจะเพิ่มเมื่อเรียนรู้ถึงเรื่องนี้", lv_title="หมวด",
                school_lede="เนื้อหาเรียงเป็นลำดับ เรื่องหนึ่งต่อยอดจากเรื่องก่อนหน้า ถ้าเพิ่งเริ่ม แนะนำให้อ่านจาก L0",
@@ -56,7 +56,7 @@ STR = {
                about_desc="เพจเรียนรู้เรื่องโดพิซซานาโปลีโดยคนทำพิซซาที่บ้าน ไม่ใช่เชฟมืออาชีพ"),
     "en": dict(lang="en", locale="en_US", nav_articles="Articles", nav_about="About", skip="Skip to content",
                menu="Main menu", all_articles="All articles", about_page="About", contact="Contact", privacy="Privacy policy",
-               toc="In this article", sources="Sources:", photo="Photo:", prev="Previous article", next="Next article",
+               toc="In this article", sources="References:", photo="Image Credit:", prev="Previous article", next="Next article",
                cta_btn="Tell us on our Facebook page", discuss="Want to talk it through or ask something?", discuss_btn="Join the conversation on this post on Facebook", discuss_page="Join the conversation on our Facebook page", articles_lede="Notes from the bench.",
                latest="Latest articles", see_all="See all", lv_all="All", lv_n="{n} articles", lv_n1="{n} article", lv_none="No articles yet", lv_label="Browse by level", lv_empty="No articles in this level yet. We will add them as we get to it.", lv_title="Level",
                school_lede="The lessons are in order and each builds on the last. If you are new, start from L0.",
@@ -177,7 +177,7 @@ def parse_post(path):
     kept = []
     for l in lines:
         s = l.strip()
-        if s.startswith("ที่มา:") or s.startswith("Sources:"):
+        if re.match(r"(ที่มา|Sources|Reference|References):", s):
             s = s.split(":", 1)[1].strip()
             for mark in ("ภาพประกอบ:", "Photo:"):
                 if mark in s:
@@ -186,6 +186,9 @@ def parse_post(path):
                     credit = credit.strip()
                     break
             sources = s
+            continue
+        if s.startswith("Image Credit:"):
+            credit = s.split(":", 1)[1].strip()
             continue
         if s.startswith("#") and all(t.startswith("#") for t in s.split()):
             tags = [t.lstrip("#") for t in s.split()]
