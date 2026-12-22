@@ -1,0 +1,65 @@
+date: 2026-12-22
+---
+“What is baker's percentage, and why is flour always 100%?”
+
+Have you ever seen a recipe that says “water 65%, salt 2.5%, yeast 0.15%”?
+Added up, they do not even reach 100.
+So what are these numbers measured against?
+
+The answer lies in a way of writing recipes called baker's percentage.
+It is the common language of bread and pizza makers almost everywhere.
+
+—————
+
+“Flour is 100%, and everything else is relative to flour”
+
+There is only one rule.
+The total weight of flour in the recipe = 100%.
+Every other ingredient is expressed as a percentage of the flour weight.
+
+For example, if you use 1,000 g of flour,
+
+- Water 650 g = 65%
+- Salt 25 g = 2.5%
+- Fresh yeast 1.5 g = 0.15%
+
+The total comes to 167.65%.
+A total above 100% is perfectly normal in this system.
+
+—————
+
+“Why is it more convenient than writing grams?”
+
+First, it is easy to scale a recipe up or down.
+If you want to use 500 g of flour, just multiply every percentage by 500.
+
+Second, recipes can be compared at a glance.
+Just seeing “water 70%” tells you the dough is wetter than a recipe with “water 60%”, without touching a calculator.
+
+Third, the water percentage in this system is exactly the hydration of the dough.
+
+—————
+
+“Where people often slip”
+
+- If a recipe uses several kinds of flour, all the flours together must add up to 100%
+- The flour and water hidden inside a starter or preferment must always be counted too
+- Some recipes calculate percentages against the weight of the whole dough, not against flour, so the numbers look lower than they really are
+
+Also, even published recipe tables have occasionally shown miscalculated percentages.
+So when you get a recipe with weights in grams, always recalculate the percentages yourself.
+
+—————
+
+In the end, baker's percentage means making flour the point of reference.
+Understand just this one principle and reading and decoding pizza recipes becomes much easier.
+
+Try converting the recipe you use now into percentages and see what percentage of water your recipe has.
+
+#DoughSchool #BakersPercentage #DoughRecipe #Doughcumentary
+
+References: The Elements of Pizza by Ken Forkish and Mastering Pizza by Marc Vetri & David Joachim
+
+Image Credit: Ron Lach / Pexels
+
+— Doughcumentary
