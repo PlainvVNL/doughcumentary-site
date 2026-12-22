@@ -1,0 +1,70 @@
+date: 2026-12-22
+---
+“What is the hydration of this recipe? Let's calculate from a real one”
+
+When looking at a pizza recipe that uses a preferment or starter,
+many people look only at the water added in the final step and assume that is the dough's hydration.
+
+Which can be far off.
+Today let's calculate the true hydration together from one Neapolitan pizza recipe.
+
+—————
+
+“The example recipe”
+
+This recipe is made over two days.
+
+On day one, prepare the starter from flour, water and a little yeast.
+
+- Flour 354 g
+- Water 354 g
+- Rest for 24 hours
+
+On day two, mix the dough.
+
+- All of the starter
+- 638 g more flour
+- 241 g more water
+- Salt and a little more yeast
+
+—————
+
+“What goes wrong if you look only at day two?”
+
+If you calculate only the water and flour added on day two,
+241 ÷ 638 = about 38%.
+That would look like a very stiff dough, which is nothing like reality.
+
+The correct way is to include the flour and water in the starter.
+
+- Total flour = 354 + 638 = 992 g
+- Total water = 354 + 241 = 595 g
+- Hydration = 595 ÷ 992 = about 60%
+
+You can see the number was off by almost half.
+
+—————
+
+“Change the water a little and the dough changes”
+
+The same recipe has another version that raises the water on day two to 340 g.
+Total water therefore moves to 354 + 340 = 694 g.
+Hydration = 694 ÷ 992 = about 70%.
+
+A difference of about 100 g of water
+turns a dough that can be lifted and stretched over the back of the hand into one so loose that it has to be shaped on the bench instead.
+
+—————
+
+In the end, dough hydration must always be calculated from “total flour” and “total water”,
+including the parts hidden in a starter or preferment, every time.
+
+Does the recipe you use have a starter or preferment? Try calculating the total hydration and see what you get.
+
+#DoughSchool #DoughHydration #DoughRecipe #Doughcumentary
+
+Reference: Mastering Pizza by Marc Vetri & David Joachim
+
+Image Credit: Antonius Ferret / Pexels
+
+— Doughcumentary
