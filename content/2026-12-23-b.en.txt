@@ -1,0 +1,70 @@
+date: 2026-12-23
+---
+“I want to make 4 pizzas: how many grams of flour do I need? One formula that works for every recipe”
+
+The recipe says to use 500 g of flour.
+But we want 4 pizzas at 270 g each.
+How do we work back to the flour weight?
+
+—————
+
+“Start from the dough ball weight you want”
+
+Neapolitan recipes in the books set the dough ball weight at about 250–300 g per pizza
+(roughly 10–12 inches, depending on the author and the recipe).
+
+This number is a starting point, not a fixed rule.
+Choose the ball weight you like first, then calculate backwards.
+
+—————
+
+“The formula that works for every recipe”
+
+You only need to remember one formula.
+
+- Total dough weight = number of balls × weight per ball
+- Sum of percentages = 1 + hydration + salt + yeast (written as decimals)
+- Flour weight = total dough weight ÷ sum of percentages
+
+Then multiply the flour weight by the percentage of each ingredient to get that ingredient's weight.
+
+—————
+
+“A worked example”
+
+Suppose we want 4 balls at 270 g each,
+with hydration 62%, salt 2.5% and yeast 0.1%
+(these numbers are an example for the calculation, not a recommended recipe).
+
+Total dough weight is 4 × 270 = 1,080 g.
+Sum of percentages is 1 + 0.62 + 0.025 + 0.001 = 1.646.
+
+Flour weight is 1,080 ÷ 1.646 ≈ 656 g.
+
+Then continue the calculation
+
+- Water 656 × 0.62 ≈ 407 g
+- Salt 656 × 0.025 ≈ 16.4 g
+- Yeast 656 × 0.001 ≈ 0.66 g
+
+Add them back up and you get almost exactly 1,080 g.
+
+—————
+
+“Things to remember”
+
+If the recipe uses a preferment or starter, count the flour and water in it too.
+Otherwise the real hydration will drift from what you calculated.
+
+In the end, this formula lets you scale any recipe up or down to the number of balls you want.
+
+Want to try calculating your recipe for 6 balls at 250 g each?
+(If you try it, drop by and tell us how many grams of flour you got so we can compare.)
+
+#DoughSchool #RecipeCalculation #BakersPercentage #Doughcumentary
+
+References: The Elements of Pizza by Ken Forkish, Mastering Pizza by Marc Vetri & David Joachim, and The Perfect Pizza Dough by Fabrizio Casucci
+
+Image Credit: Ksenia Chernaya / Pexels
+
+— Doughcumentary
