@@ -17,9 +17,7 @@ Once the flour weight is off, everything calculated as a percentage of flour is 
 The water, the salt and the yeast.
 The hydration you intended is then not the number that is really in the bowl.
 
-—————
-
-“The less yeast, the easier to get wrong”
+And when we have to weigh a very small amount of yeast, mistakes happen all the more easily.
 
 Let's look at real numbers.
 Long-maturation pizza recipes use fresh yeast at about 0.1–0.25% of the flour weight.
@@ -36,13 +34,12 @@ The dough will rise noticeably faster than planned.
 
 —————
 
-“What kind of scale do they use?”
+So how do we avoid getting it wrong?
 
-One author uses a scale that reads to 0.1 g as standard.
-Another says his lowest-yeast recipe needs a scale that reads to 0.01 g.
-
-For flour, water and salt, an ordinary kitchen scale that reads in 1 g steps is enough,
+For ingredients weighed in large amounts, such as flour, water and salt, an ordinary kitchen scale that reads in 1 g steps is enough,
 because their numbers are in the hundreds or tens, so an error of 1 g matters very little.
+
+But for ingredients weighed in very small amounts, you need a scale that reads to 0.1 g as standard.
 
 —————
 

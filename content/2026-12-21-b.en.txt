@@ -2,16 +2,14 @@ date: 2026-12-21
 ---
 “Can you use a sourdough starter instead of yeast in pizza?”
 
-Many people who bake bread at home already keep a sourdough starter in the kitchen.
+Many people who bake bread keep a sourdough starter in the kitchen.
 The question that follows is
 can you use that same starter to make pizza instead of commercial yeast?
 
 The short answer is yes.
 But you need to adjust the proportions in the recipe a little.
 
-—————
-
-“A starter is not just yeast”
+For those who may not know,
 
 A starter is flour and water fermented until wild yeast and lactic acid bacteria live in it.
 Pizza made with a starter therefore often has a mild sourness and an aroma different from dough made with commercial yeast.
@@ -19,9 +17,7 @@ Pizza made with a starter therefore often has a mild sourness and an aroma diffe
 Another important point is that a starter already contains both flour and water.
 If you simply scoop it in, the flour and water proportions of the whole recipe immediately go off.
 
-—————
-
-“How to adjust the recipe”
+So how do we adjust the recipe?
 
 Suppose you use a starter at 100% hydration, meaning equal weights of flour and water,
 and the original recipe uses 500 g of flour.
@@ -33,11 +29,7 @@ and the original recipe uses 500 g of flour.
 Because 200 g of starter already has 100 g of flour and 100 g of water mixed in.
 When you subtract the same amounts, the total flour and total water in the dough stay the same as the original recipe.
 
-—————
-
-“More patient than commercial yeast”
-
-Every jar of starter has a different strength.
+However, a word of caution: every jar of starter has a different strength.
 It depends on the age of the starter, its feeding cycle, and the temperature in the kitchen.
 
 One sourdough recipe ferments at room temperature for about 6 hours, then divides the dough and rests it for about 3 more hours.

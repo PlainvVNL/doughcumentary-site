@@ -3,15 +3,14 @@ date: 2026-12-23
 “I want to make 4 pizzas: how many grams of flour do I need? One formula that works for every recipe”
 
 The recipe says to use 500 g of flour.
-But we want 4 pizzas at 270 g each.
+But we want 4 pizzas, each using a 270 g dough ball.
 How do we work back to the flour weight?
 
 —————
 
 “Start from the dough ball weight you want”
 
-Neapolitan recipes in the books set the dough ball weight at about 250–300 g per pizza
-(roughly 10–12 inches, depending on the author and the recipe).
+Neapolitan recipes in the books set the dough ball weight at about 250–300 g per pizza.
 
 This number is a starting point, not a fixed rule.
 Choose the ball weight you like first, then calculate backwards.
