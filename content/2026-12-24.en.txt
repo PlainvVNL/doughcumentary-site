@@ -1,12 +1,15 @@
 date: 2026-12-24
 ---
-“When the oven is very hot, should the dough be drier or wetter? Hydration has to match the oven”
+“With a very hot oven, should the dough have low or high hydration?”
 
-A dough recipe that makes beautiful pizza in a pizzeria's wood-fired oven
-does not turn out the same baked in a home oven. Ever had that?
+“The dough's hydration has to match the oven's temperature”
 
-The problem is often not your skill,
-but that the dough's hydration does not match the oven.
+We once copied the exact same dough recipe from the owner of a Neapolitan pizzeria.
+But baked in our home oven, the result was worlds apart.
+
+At first we did not understand why, until we studied it and came to understand.
+It turns out the problem is often not skill,
+but that the dough's hydration does not fit the oven's temperature.
 
 —————
 
@@ -15,6 +18,7 @@ but that the dough's hydration does not match the oven.
 Think of it simply: while baking, the water in the dough keeps evaporating.
 
 - A very hot oven bakes the pizza in under a minute, so little water evaporates and the crust stays soft
+
 - A less hot oven needs several minutes, so a lot of water evaporates and the crust turns dry and crisp
 
 So the less hot the oven, the more water the dough needs to start with
@@ -22,39 +26,24 @@ to stay soft after baking.
 
 —————
 
-“Numbers from two books”
+Let us paint the picture.
 
-One author arranges Neapolitan dough recipes by oven like this
+If you use a wood-fired oven, it can reach about 350–480 °C, which is very hot.
+At this level, just 60–90 seconds is enough to cook the dough through, and sometimes it can even burn.
+(This may be why traditional Neapolitan pizza uses a hydration of about 58–63%.)
 
-- A wood-fired oven at about 343–371 °C uses hydration of about 60%
-- A home oven at about 260–288 °C uses hydration of about 70%
+When the pizza only stays in the oven for a short time,
+a hydration of around 55–65% is the balance point where the dough is neither too dry nor too wet.
 
-Another author, who wrote a book specifically for home ovens, points the same way.
-A home oven reaches a maximum of about 290 °C and bakes for about 7 minutes, and he uses hydration of about 70%.
-
-He also says the flip side.
-If you bake a low-water recipe in a home oven, the base turns dry and crisp all over,
-but if you put 70% water into a very hot oven, the dough turns soggy because the base has not set in time.
+But if you use a home oven, which only reaches about 250 °C,
+you cannot avoid baking longer, perhaps 7–8 minutes, so the dough cooks through the whole base.
+In this case you should use a hydration of about 70% or more, so that your pizza does not turn hard as a rock.
 
 —————
 
-“How to use these numbers properly”
+In short: a very hot oven calls for dough with less water, and a less hot oven calls for dough with more water.
 
-The numbers above belong to each author and to his own oven.
-They are not rules that apply to every oven.
-
-Another book gives the hydration range for Neapolitan dough as about 58–63%,
-which again differs from the two above,
-because each person bakes with a different oven, flour and maturation time.
-
-Your oven may not match the oven in any book.
-So treat these numbers as a direction,
-then adjust the hydration little by little according to baking time and the results you get.
-
-In the end, a very hot oven takes a drier dough and a less hot oven takes a wetter dough.
-That is the principle both authors above point to in common.
-
-What kind of oven do you use now, and what dough hydration are you using?
+Adjust it to your situation.
 
 #DoughSchool #DoughHydration #Oven #Doughcumentary
 

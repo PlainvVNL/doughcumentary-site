@@ -1,66 +1,74 @@
 date: 2026-12-24
 ---
-“How many minutes should you knead dough? Three books give numbers ten times apart”
+“How long should you knead dough, and what should be the measure?”
 
-The same question, very different answers.
+Every source says something different.
 
-One book says to mix for only 30–60 seconds.
-Another says to knead with a machine for 12–15 minutes.
-Who is right?
+Some say 15 minutes, others say 20 minutes.
+
+So who is right?
+
+Actually, nobody is right or wrong, because the goal of kneading should not be measured by duration at all.
+
+So what should we use as the measure that the dough has been kneaded properly?
+
+The answer is “temperature”.
+
+We use temperature as the measure because the dough temperature before use (Final Dough Temperature) matters a great deal.
+
+It indicates what texture the pizza will have, whether chewy, soft or thin and airy, and it also affects the aroma and flavor of the pizza.
+
+This is because the dough temperature before use determines how active the yeast is.
+
+If you knead so long that the temperature climbs to 27–28 °C, the yeast starts multiplying frantically before kneading is even finished. The result is over-fermented dough with a damaged gluten structure and an unbalanced aroma and flavor.
+
+On the other hand, if you knead too briefly and use the dough while it is still only 17–18 °C, the yeast is not yet active, like someone knocked out cold, and cannot produce CO2 to make the dough rise.
+
+The ideal dough temperature for use, for us, is 24–25 °C, which we think is the sweet spot.
+
+We did not come up with this number ourselves. Some books also describe a rough suitable temperature range, for example The Perfect Pizza Dough by Fabrizio Casucci.
+
+But the person who crystallized this understanding for us is a pizza chef on YouTube who sells from a food truck in England.
+
+This chef is called Adam, and his channel is Peddling Pizza (also the name of his business). I recommend subscribing; he shares his knowledge for free, holding nothing back.
+
+Back to the lesson...
+
+Once you have the 24–25 °C target, how long you need to knead depends on the temperature of your ingredients and of the room.
+
+For example, we chill every ingredient (water, flour, olive oil, salt) in the fridge for at least 1 hour before mixing, so the ingredients are at around 4 °C.
+
+You can probably guess why. Thailand's weather is seriously hot. Even in an air-conditioned room, the starting temperature is already around 25 °C.
+
+So if you mix with room-temperature ingredients, it is almost impossible to reach a Final Dough Temperature of 24–25 °C.
+
+We mix with a Spiral Mixer, which creates a lot of friction in the dough, so the dough temperature rises fairly quickly.
+
+From direct experience, after mixing everything and running the machine for about 15 minutes, the dough temperature reaches the desired 24–25 °C.
+
+However, in real kneading, besides temperature you may also need to check the dough itself to see whether the gluten is strong enough.
+
+For example, when the dough reaches 24 °C, you should try stretching it, or do a Windowpane test, and then decide whether to keep kneading up to 25 °C.
+
+If it already looks very good at 24 °C, you can stop. But if you check and the gluten is still not strong, and the Windowpane test still tears, keep kneading until 25 °C.
+
+As you can see, these steps require measuring the temperature all the time. A probe thermometer for food is therefore “very” necessary. Otherwise it is like working blindfolded.
+
+So we recommend getting one to use.
 
 —————
 
-“Both are right, because the goals differ”
+There is actually much more detail in this step. For example, different ways of kneading give different dough temperatures, and kneading by hand raises the temperature the least.
 
-The numbers differ because the pizza each person wants is different.
-
-—————
-
-“Style 1: short mixing by hand”
-
-The first author mixes by hand just until the ingredients come together, about 30–60 seconds.
-He rests the dough for 15–20 minutes, then kneads briefly for about 30 more seconds.
-
-His reasoning is that if you mix too long, the gluten lines up very tightly
-and the pizza base turns tough and loses the “lightness” he wants.
-He lets time develop the dough structure instead of kneading force.
+We will cover that in later articles.
 
 —————
 
-“Style 2: long machine kneading”
-
-Another author uses a machine for 12–15 minutes.
-The result he gets is small, tight air bubbles and a chewy pizza crumb.
-
-He says that kneading by hand, or not kneading at all, gives a different result:
-larger bubbles and a softer crumb.
-
-The third author gives a time depending on the flour used.
-A weak flour (W about 220–240) should not be kneaded longer than 12–14 minutes,
-while a very strong flour (W about 350–400) can be kneaded for up to 20 minutes or more.
-(He wrote this range for professional mixers.)
-
-—————
-
-“So which should we choose?”
-
-The straight answer is that it depends on the pizza you want.
-
-- For a thin, light base, use short mixing with a rest
-- For a dense, chewy-soft crumb, knead longer
-- If the flour is high in protein, the kneading time has to be longer accordingly
-
-What you should do is choose your goal first,
-then choose the kneading method that matches it.
-
-In the end, the kneading times in the books are not the only answer.
-They are tools each author chose to get the pizza he likes.
-
-Which kind of pizza base do you prefer, thin and light or chewy and soft?
+Today's Key Takeaway: stop using time as the measure for kneading dough, and use temperature instead.
 
 #DoughSchool #KneadingDough #Gluten #Doughcumentary
 
-References: The Elements of Pizza by Ken Forkish, Mastering Pizza by Marc Vetri & David Joachim, and The Perfect Pizza Dough by Fabrizio Casucci
+Reference: The Perfect Pizza Dough by Fabrizio Casucci
 
 Image Credit: Patricio Nahuelhual / Pexels
 
