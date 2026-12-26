@@ -18,7 +18,6 @@ but that the dough's hydration does not fit the oven's temperature.
 Think of it simply: while baking, the water in the dough keeps evaporating.
 
 - A very hot oven bakes the pizza in under a minute, so little water evaporates and the crust stays soft
-
 - A less hot oven needs several minutes, so a lot of water evaporates and the crust turns dry and crisp
 
 So the less hot the oven, the more water the dough needs to start with

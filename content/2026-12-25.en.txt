@@ -1,59 +1,84 @@
 date: 2026-12-25
 ---
-“Flour, water, salt, yeast: which goes in first? The one thing to watch is salt and yeast”
+“Flour, water, salt, yeast: what order do they go in?”
 
-There are only four dough ingredients to add.
-Does the order really matter?
+In our post about salt,
 
-The answer is yes.
-But it matters for one reason only: the yeast and the salt.
+we briefly covered when to add the salt, along with the other ingredients:
 
 —————
 
-“Why do salt and yeast need care?”
+1. Put the flour in first
+2. Then add the yeast
+3. Add water, no more than about 80% of the total
+4. Mix for about 5–8 minutes, then add the salt
+5. Add all the remaining water
 
-Salt draws water out of yeast cells through osmosis.
-A cell that loses water works more slowly.
-With enough salt, the yeast can die.
-
-This is why Fabrizio Casucci, the Italian pizza maker who wrote a book on pizza dough, warns plainly:
-do not let yeast touch salt directly.
-
-At Doughcumentary, we follow this principle.
+Then knead until you reach the Final Dough Temperature you want.
 
 —————
 
-“The order this principle leads to”
-
-For machine mixing, the order he uses is
-
-- Put the flour in first
-- Crumble the yeast in
-- Add water, no more than about 80% of the total
-- Mix for about 5–8 minutes, then add the salt
-- Add the remaining water
-
-Notice that the salt is moved to later,
-after the yeast has been mixed and spread through the dough.
+If all you want is the recipe, you can close this page now. But if you want to know the reason behind each step, let's keep going.
 
 —————
 
-“Other books order it differently”
+“Why does the flour go in before the water?”
 
-Other authors who mix by hand order it differently.
+We add the flour first because it helps the flour spread evenly.
 
-One uses the order water → dissolve the salt → dissolve the yeast → add the flour.
-Another uses dissolve the salt in the water → add the yeast → add the flour (in a recipe that uses very little yeast).
+If the water goes in first and the flour follows, you are more likely to get lumps (clumping), flour dust in the air, or flour stuck to the bottom of the bowl.
 
-These two approaches are what each author uses with his own recipes.
-As for the principle between salt and yeast, we go with what Casucci explains.
+It also lets the flour absorb the water gradually, and keeps the dough from getting too wet when the recipe has a high hydration.
+
+“Why is yeast second?”
+
+The yeast goes in next so that it does not come into direct contact with the salt.
+
+At this step, if you use Dry Yeast or Instant Yeast, I suggest setting aside some of the water, dissolving the yeast in it completely, and then pouring it into the flour.
+
+After that, add the water little by little so the flour can absorb it slowly, but do not add all of it.
+
+We hold some water back so that we can add it after the salt.
+
+That remaining water helps the salt dissolve and blend into the dough easily.
+
+In our recipe, the salt goes in after about 5–8 minutes of mixing.
+
+By then the dough has started to come together, and the remaining water goes in as the final step.
 
 —————
 
-In the end, there is more than one order for adding ingredients.
-But the point to remember is not to let yeast and salt touch directly.
+However, some recipes have different ingredients or details, for example:
 
-What order do you add your ingredients in?
+“Extra Virgin Olive Oil (EVOO)”
+
+In Contemporary Neapolitan Pizza, where a light, airy dough is popular, some people like to add EVOO to the dough as well.
+
+The question is when to add it.
+
+When we first started practicing, we added it last, because we had been taught that oil gets in the way of gluten formation.
+
+—————
+
+But when we actually tried it, we got the opposite result.
+
+We struggled for a long time, because adding EVOO last made the dough come together very slowly. As soon as it went in, the dough seemed to turn runny again.
+
+It took a long while before it gathered into a pumpkin shape.
+
+Then we found the answer in the same book by Fabrizio Casucci that we mention so often.
+
+His advice was unlike anything we had seen elsewhere: add the oil early, right after the flour. His reasoning in the book is that EVOO disrupts the dough structure. Added at the end, it makes the dough harder to bring together and lengthens the kneading time, which in turn pushes the dough temperature too high.
+
+Once we read that, it finally clicked why adding EVOO at the end had caused us those problems.
+
+When we changed the order, the oil went in while the flour was still trying to bind with the water. Adding EVOO at that stage did not change much, and it had no effect on the kneading time at all.
+
+—————
+
+In short, the order of ingredients affects the dough more than you might think, whether that means keeping salt and yeast from meeting at too high a concentration for the yeast to work fully, or adding EVOO at the right moment so the dough structure develops smoothly and the FDT is easier to control.
+
+Watch how your own flour behaves, then adjust the order to suit your equipment and room temperature.
 
 #DoughSchool #MixingDough #Yeast #Salt #Doughcumentary
 
