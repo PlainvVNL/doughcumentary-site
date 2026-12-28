@@ -1,0 +1,52 @@
+date: 2026-12-28
+---
+“What should we watch out for when making biga or poolish in a hot Thai kitchen?”
+
+Most preferment formulas are written for rooms much cooler than a Thai kitchen.
+A number like 18 °C sounds ordinary,
+but in a Thai hot season even keeping a room that cool is hard.
+Today we'd like to look at how heat affects a preferment.
+
+—————
+
+“The numbers in recipes assume a 19–21 °C room”
+
+The numbers we see in recipes, such as biga at about 18 °C and poolish at about 20–22 °C,
+assume a room around 19–21 °C.
+If our kitchen is much warmer, the yeast works faster than planned.
+So a written fermentation time of 12–20 hours becomes clearly shorter.
+
+—————
+
+“How far does the water formula go”
+
+Italian formulas have a way to calculate the water temperature so a preferment ends up at its target.
+For biga, take 55 minus (room temperature + flour temperature). The target is about 20–21 °C after mixing.
+Try plugging in numbers. If the room and the flour are both around 30 °C, the result is 55 − (30 + 30) = −5 °C.
+That is a figure we calculated ourselves, and a negative result means even ice-cold water isn't enough.
+In effect it tells us that in a room this hot, water alone can't solve it.
+
+—————
+
+“So what can we do”
+
+The advice from a baker's book written for hot places points the same way: use cooler water, use less yeast, and expect to test many times.
+One book suggests lowering the water temperature by about 5–8 °C in summer.
+And don't assume the flour is cooler than the room. Measure the flour temperature with a thermometer.
+We don't have a ready-made number for Thai kitchens, because such a number has to come from testing in each person's kitchen.
+
+—————
+
+In short, the numbers for preferments are a starting point from rooms cooler than ours.
+Always measure the room, the flour and the preferment yourself,
+then write down time and temperature to adjust the next batch.
+
+How warm is your kitchen when you make dough?
+
+#DoughSchool #Preferment #NeapolitanPizza #Doughcumentary
+
+References: The Perfect Pizza Dough by Fabrizio Casucci and The Elements of Pizza by Ken Forkish (the calculation in the example is ours)
+
+Image Credit: Jahratreza / Pexels
+
+— Doughcumentary
