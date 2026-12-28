@@ -1,0 +1,54 @@
+date: 2026-12-28
+---
+“How do we calculate biga in a recipe: how much flour and water, and how much is left?”
+
+Recipes that include biga often confuse people at one point.
+Which flour is the flour in the biga, and which is added later, and what does the hydration in the recipe count?
+Today we'd like to calculate it step by step.
+
+—————
+
+“Rule one: always count from the total flour”
+
+Remember that every percentage in the formula is measured against all of the flour (the flour in the biga plus the flour added later).
+Total flour = 100%.
+Total hydration means all of the water (in the biga and added later) compared with the total flour.
+The biga share is the flour in the biga compared with the total flour too.
+
+—————
+
+“A worked example”
+
+We calculated this example ourselves to explain the reasoning. It is not anyone's published recipe.
+Say total flour is 1,000 g, total hydration is 62%, biga is 30%, and the biga uses 44% water.
+- Flour in the biga = 1,000 × 30% = 300 g
+- Water in the biga = 300 × 44% = 132 g
+- Fresh yeast in the biga = 300 × 1% = 3 g
+- Flour added at the final mix = 1,000 − 300 = 700 g
+- Total water = 1,000 × 62% = 620 g, so water added at the final mix = 620 − 132 = 488 g
+- Salt is calculated from the total flour, for example 2.5% = 25 g (added at the final mix, not in the biga)
+
+—————
+
+“Check before you start”
+
+Add it back: flour 300 + 700 = 1,000 g.
+Water 132 + 488 = 620 g, which is exactly 62% of the total flour.
+The mistake people make most often is forgetting to subtract the water in the biga from the total water, which makes the final dough wetter than intended.
+And remember that if you use more biga, the water and flour added later change too.
+
+—————
+
+In short, start with total flour = 100%, and separate out the part in the biga first.
+Total water minus the water in the biga is the water still to add.
+This way you won't go wrong when you change the number of dough balls or the share.
+
+Could you try calculating with your own amount of flour, and tell us where you get stuck?
+
+#DoughSchool #BakersPercentage #Biga #Doughcumentary
+
+Reference: The Perfect Pizza Dough by Fabrizio Casucci (figures in the worked example calculated by us)
+
+Image Credit: Klaus Nielsen / Pexels
+
+— Doughcumentary
