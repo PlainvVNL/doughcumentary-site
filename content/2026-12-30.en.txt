@@ -4,13 +4,13 @@ date: 2026-12-30
 
 Home pizza makers often ask whether an ordinary oven can make Neapolitan-style pizza.
 The short answer is yes, but the recipe has to be matched to the oven.
-Today we'd like to look at the figures one book uses to pair oven heat with dough hydration.
+Today let's match oven heat with dough hydration.
 
 —————
 
 “Pairing by oven”
 
-The book pairs them like this:
+Start with these numbers:
 - A wood oven at about 343–371 °C goes with dough at about 60% hydration
 - A home oven at about 260–288 °C goes with dough at about 70% hydration
 
@@ -22,19 +22,18 @@ A very hot oven bakes the pizza in a short time, so water has little time to eva
 A very wet dough may still be damp when the surface has already burned.
 A home oven is less hot and bakes longer, so water has more time to leave,
 and we can use wetter dough and still get a crisp result.
-This is our own explanation of the reasoning; the figures above come from the book.
 
 —————
 
 “The leopard spots on the rim”
 
-The same book says that if we see leopard-like burnt spots, the oven is hot enough.
+If we see leopard-like burnt spots, the oven is hot enough.
 It is a visual signal we can read without relying on a thermometer alone.
 
 —————
 
 In short, a hotter oven takes drier dough, and a less hot oven can take wetter dough.
-The figures are guidance from abroad; every oven is different, so test and keep notes.
+Every oven is different, so start from the numbers above and keep notes for next time.
 
 How hot is your oven, and what hydration do you use?
 
